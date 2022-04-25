@@ -63,13 +63,25 @@ with the following
 ```
 #### Create an empty webpage
 - Create an empty file called index.html
-- Stage and commit 
-
-
-#### Modification du fichier index.html
-#### Git Add / Git Commit 
-#### 
-
+- Stage the newly created file `index.html`
+- Commit the staged modification, give this commit a meaningful comment 
+- 
+#### Create the webpage 
+- Add a basic html skeleton 
+```html
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title> </title>
+  </head>
+  <body>
+    
+  </body>
+</html>
+```
+- Stage and commit this modification 
+#### Add some conten
 ### Create an Empty project on Github
 #### Git Push
 
