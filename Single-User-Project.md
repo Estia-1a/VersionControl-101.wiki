@@ -1,5 +1,6 @@
 # Version Control System - Activity 1 
 ## Mise en place 
+
 ### Github account creation 
 *note*: if you already have a personal github account you use it, you can link it with your estia address to get the [benefits](https://education.github.com/pack#offers) of being a students 
 1. Go to [github.com](https://github.com/signup) and create an account using your **estia email address** 
@@ -11,9 +12,9 @@ this email address will be used to sign your commits, if you use it on public re
 2. In the "Access" section of the sidebar, click  **Emails**.
 3. To keep your email address private when performing web-based Git operations, click **Keep my email addresses private**.![Image of checkbox to keep your email address private](https://docs.github.com/assets/cb-31265/images/help/settings/email_privacy.png)
 4. Copy the email address (number-name@users.noreply.github.com) when you need to configure your git client. 
-### Installation d'un client GIT 
-A faire avant la séance si possible. 
-- Téléchargement du client [SmartGit](https://www.syntevo.com/smartgit/)
+### Git Client Installation
+
+If you are already using a specific git client, you can continue using this one. Otherwise we invite you to use smartgit. 
 
 #### Instruction 
 1. **Download:** the [portable bundle](https://www.syntevo.com/downloads/smartgit/smartgit-portable-21_2_2.7z)
@@ -28,31 +29,41 @@ A faire avant la séance si possible.
 
 ## First Project - your github page 
 
-Our first project will be to create you personal page on github. 
-> The aim of the project is to try the concept seen in class : 
-    - Staging modification
-    - Commits
+Your first project will be to create you personal page on Github. We invite you to create your public profile, you are free to select the content and the design your page as you wish. However this page will be public and you are producing it in the context of a class. **Stay classy**
+
+> The aim of the project is to try hands on the concepts seen in class : 
+    - Staging modifications
+    - Creating Commits
     - Creating Branches
     - Merging Branches
 
-You will start locally by iteratively modifying your page, you are free to have your page as you wish, **the goal is to make small change and commits regularly to handle the concepts.** 
+1. You will start **locally** by iteratively modifying your page : **the goal is to make small change and commits regularly to handle the concepts,** not creating the page in one go. 
+2. You will then work with a remote repository on Github. This repository will have a *specific name*  if you want it to work as your public page.
 
 ### Start from scratch 
 1. Create an empty folder named `githubPage` in your preferred directory (where you want your projects to be stored, maybe document/1a/info/)
 2. Select a folder 
 
 #### Your first commit 
-Your first commit will be a readme file. A readme file is a text file 
+Your first commit will be a readme file. 
+A README is a text file that introduces and explains a project. It contains information that is commonly required to understand what the project is about. 
+It should explain how to install, use or contribute to your project. 
 
+It should be the first file you create on a project as it will give you the habit of documenting your projects. Readme are usually written in a format call [markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) that allows you to easily write formatted text with a text editor. 
+
+Today, we will use it to mark what we have to do for this activity. 
+
+```markdown 
 with the following 
     - [ ] Create your first commit with Readme
     - [ ] Create a bare index.html 
     - [ ] Add first elements about you
     - [ ] Create a branch : Style 
     - [ ] 
-
-#### Create an empty 
-- Creation d'un fichier index.html
+```
+#### Create an empty webpage
+- Create an empty file called index.html
+- Stage and commit 
 - 
 #### Git add 
 #### Git Commit 
@@ -60,8 +71,15 @@ with the following
 #### Git Add / Git Commit 
 #### 
 
-### Creation d'un projet "vierge" sur github
+### Create an Empty project on Github
 #### Git Push
 
-#### Validation
-Suppression du répertoire local, récupération. 
+#### Readme
+ If you have correctly created your README.md file at the top of your repository, Github will display it when you open your repository on github.com. 
+
+#### Cloning 
+1. Commit and push all your change. 
+2. **Delete your local repository**
+3. Clone the project back from github
+
+
