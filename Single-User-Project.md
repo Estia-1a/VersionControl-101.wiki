@@ -64,9 +64,8 @@ with the following
 #### Create an empty webpage
 - Create an empty file called index.html
 - Stage and commit 
-- 
-#### Git add 
-#### Git Commit 
+
+
 #### Modification du fichier index.html
 #### Git Add / Git Commit 
 #### 
