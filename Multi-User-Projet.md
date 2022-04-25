@@ -2,17 +2,21 @@
 ## Objectives
 
 - Team based Project :  Create and manage a small project as a team, use tools provided by github to help you
-- 
+- Learn about advanced concept
 
-### Clone d'un projet depuis Github - Classroom 
+### Classroom 
+
 
 
 ### Concepts to explore
 
+#### Basic Concepts
 - Basic concept seen in class
 - 
-
-- Pull Request
+#### Basic Concepts
 - Rebase
   - Rebase Interactive
- - 
+#### Branch Management
+- Pull Request
+- Git flow 
+- 
