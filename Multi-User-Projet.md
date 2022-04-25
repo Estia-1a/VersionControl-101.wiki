@@ -6,3 +6,13 @@
 
 ### Clone d'un projet depuis Github - Classroom 
 
+
+### Concepts to explore
+
+- Basic concept seen in class
+- 
+
+- Pull Request
+- Rebase
+  - Rebase Interactive
+ - 
