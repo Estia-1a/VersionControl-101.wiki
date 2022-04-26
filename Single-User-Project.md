@@ -150,14 +150,22 @@ Things to try :
 
 
 
-### Create an Empty project on Github
+### Working with a Remote
 For now, you only have a local project.
 This step will explain how to `push` your project to a remote repository on GitHub.
+
+#### Create an empty repository
+1. Go to github.com
+2. Create a new repository named _username_.github.io, where _username_ is your username
+  - Example: my username is dhmmasson, my repository is 
+
 
 #### Git Push
 **WILLIAM EDIT** 
 *I usually clone the empty repository so that after I can simply push without getting into the settings anymore. Not sure how to link a local repo with a remote origin in smartgit. I will try in the afternoon if this section is still empty*
-
+1. Go to the repository 
+2. Copy the url https://github.com/dhmmasson/dhmmasson.github.io
+Remote > Add 
 
 #### Readme
  If you have correctly created your README.md file at the top of your repository, GitHub will display it when you open your repository on github.com. 
