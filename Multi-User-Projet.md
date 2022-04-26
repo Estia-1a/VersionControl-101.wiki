@@ -24,7 +24,7 @@ You can then assign issues to specific members, close issues that are done, etc.
 
 
 
-### Concepts to explore
+<!-- ### Concepts to explore
 
 #### Basic Concepts
 - Basic concept seen in class
@@ -35,4 +35,4 @@ You can then assign issues to specific members, close issues that are done, etc.
 #### Branch Management
 - Pull Request
 - Git flow 
-- 
+-  -->
