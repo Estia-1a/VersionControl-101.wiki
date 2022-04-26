@@ -23,6 +23,9 @@ You can then assign issues to specific members, close issues that are done, etc.
 ### Classroom 
 
 
+## Evaluation
+
+**WILLIAM EDIT**: What is the evaluation? QCM?
 
 <!-- ### Concepts to explore
 
