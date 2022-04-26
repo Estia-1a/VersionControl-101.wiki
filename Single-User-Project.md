@@ -4,7 +4,7 @@
 ### GitHub account creation 
 *Note*: If you already have a personal GitHub account you can use it, you can link it with your Estia address to get the [benefits](https://education.github.com/pack#offers) of being a students 
 1. Go to [github.com](https://github.com/signup) and create an account using your **estia email address** 
-2. You can select students
+2. You can select student
 
 This email address will be used to sign your commits, if you use it on public repository it will be visible. Github offers you the possibility to have a private email  associated with your commits (you can't use it to receive mails.)
 #### Get a private email address 
