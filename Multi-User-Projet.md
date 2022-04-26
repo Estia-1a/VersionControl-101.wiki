@@ -6,12 +6,15 @@
 
 # Task
 
-Create a small website that will list and explain git commands (e.g., push, rebase, amend, etc).
+Create a small website that will list and explain git commands (e.g., push, rebase, amend, pull request, etc).
 Basically, you should obtain one or more webpages (with only one style sheet) with:
 * the name of the command
 * a brief explanation with your own words
 * a tutorial on when and how to use the command with SmartGit (or your own git client)
 * A figure explaining what is happening (e.g., a graph, branch visualization, etc)
+
+> You can have one main page and then one page per command, or one page per categories of commands (e.g., branches, repositories, etc), or even one page with everything alphabetically ordered and a main menu. 
+> Basically, the task is only here for you to manipulate files and collaborate with others. Do not hesitate to have conflicts by working on the same files! **The goal is for you to see how git and github can help you to work on common and shared content**.
 
 ### Classroom 
 
