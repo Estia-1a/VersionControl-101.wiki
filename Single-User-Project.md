@@ -75,14 +75,14 @@ This will be my home page
   - [ ] 3.2) First fast-forward Merge
     - [ ] 3.2.1) Go back to the main Branch
     - [ ] 3.2.2) Merge Style into main ( fast-forward )
-    - [ ] 3.2.3) include the css into your html
+    - [ ] 3.2.3) Include the css into your html
     - [ ] 3.2.4) Commit the new index.html
   - [ ] 3.3. First Merge-Commit
     - [ ] 3.3.1) checkout the branch style
     - [ ] 3.3.2) Add some more style and commit
     - [ ] 3.3.3) checkout the branch main
     - [ ] 3.3.4) Merge the change from style
- - [ ] 3. Remote Repository
+ - [ ] 4. Remote Repository
 ```
 
 ### Linear History 
