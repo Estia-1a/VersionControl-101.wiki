@@ -2,7 +2,7 @@
 ## Setup
 
 ### GitHub account creation 
-*note*: if you already have a personal GitHub account you can use it, you can link it with your Estia address to get the [benefits](https://education.github.com/pack#offers) of being a students 
+*Note*: If you already have a personal GitHub account you can use it, you can link it with your Estia address to get the [benefits](https://education.github.com/pack#offers) of being a students 
 1. Go to [github.com](https://github.com/signup) and create an account using your **estia email address** 
 2. You can select students
 
@@ -16,7 +16,7 @@ This email address will be used to sign your commits, if you use it on public re
 
 If you are already using a specific git client, you can continue using this one. Otherwise, we invite you to use Smartgit. 
 
-#### Instruction 
+#### Instructions
 1. **Download:** the [portable bundle](https://www.syntevo.com/downloads/smartgit/smartgit-portable-21_2_2.7z)
 2. **Unpack:**   unzip the downloaded 7z file into an arbitrary directory of your choice (depending on the available space on your computer, you may prefer `C:/programs/`)
  3. **Start**: Once unzipped : launch `smartgit.exe` in the `bin`  folder 
@@ -24,12 +24,12 @@ If you are already using a specific git client, you can continue using this one.
  5. **User Info:** 
     - *User Name* will be used to sign your commits : Type your name or alias. Remember that this is what teachers will see when you commit. (And the rest of the world  on public project). 
     - *Email address* Use the email address of your [github account]. Prefer your estia address or the private address provided by github as it will help keep track of your production when submitting the Projet Génie Info. 
-6. **ssh client:** 
+<!-- 6. **ssh client:**  -->
   
 
-## First Project - your github page 
+## First Project - your GitHub page 
 
-Your first project will be to create you personal page on Github. We invite you to create your public profile, you are free to select the content and the design your page as you wish. However, this page will be public, and you are producing it in the context of a class. **Stay classy**
+Your first project will be to create you personal page on GitHub. We invite you to create your public profile, you are free to select the content and the design your page as you wish. However, this page will be public, and you are producing it in the context of a class. **Stay classy**
 
 > The aim of the project is to try hands on the concepts seen in class : 
     - Staging modifications
@@ -37,8 +37,8 @@ Your first project will be to create you personal page on Github. We invite you 
     - Creating Branches
     - Merging Branches
 
-1. You will start **locally** by iteratively modifying your page : **the goal is to make small change and commits regularly to handle the concepts,** not creating the page in one go. 
-2. You will then work with a remote repository on Github. This repository will have a *specific name*  if you want it to work as your public page.
+1. You will start **locally** by iteratively modifying your page : **the goal is to make small changes and commits regularly to handle the concepts,** not creating the page in one go. 
+2. You will then work with a remote repository on GitHub. This repository will have a *specific name*  if you want it to work as your public page.
 
 ### Start from scratch 
 1. Create an empty folder named `githubPage` in your preferred directory (where you want your projects to be stored, maybe document/1a/info/)
@@ -80,12 +80,14 @@ This will be my home page
   - [ ] checkout the branch main
   - [ ] Merge the change from style
 ```
+
 ### Linear History 
 #### Create an empty webpage
 - Create an empty file called index.html
 - Stage the newly created file `index.html`
 - Commit the staged modification, give this commit a meaningful comment 
-- 
+- Push your changes to GitHub
+
 #### Create the webpage 
 - Add a basic HTML skeleton 
 ```html
@@ -111,10 +113,10 @@ flowchart BT
 - Add some content about you ( Personal Info, Formation, Experience, )
 - Stage 
 - Commit 
-- Repeat until you have 
+- Repeat until you have something similar to:
 
 ![](https://mermaid.ink/img/pako:eNo1kNtqAjEQhl9lyNUKWiql0i4ieFjBQkGwl3szJrMamoMkE6qI795str2b-f4Dk9yF9IpELTrjf-QZA8Pqq3UAsHOaq9dZh7Pp_BgW_arRgPTWah7BZLKAZfU2fcdj0Rt74Rvs8UT99pEiAzqgQrVTdH06szWjUr0s6VUln7sXKv7DNxli7_p5qRQpiN4SHDFqCX0QIockOQUC9sBnGqjyMllyPPSuSu-62lOI3uVjd67zg7Qu0qba-mCRtXcD3hTcVM31QkGTkzTwpvBt9amjJGPQ-RRHYiws5bhW-b_uva8V-RJLrajzqKjDZLgVrXtka7ooZGqUZh9E3aGJNBaY2B9uToo6P4f-TRuNp4D2z_X4BUD9g8o)
-%%
+
 ```mermaid
 flowchart BT
    Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
@@ -124,7 +126,6 @@ flowchart BT
    D --> E(Experience)
    E --> F(Miscellanous)
 ```
-%%
 
 Things to try : 
 - modify a commit message : Come back to your commits and add more information to your commits message 
