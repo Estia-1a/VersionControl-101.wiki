@@ -8,7 +8,7 @@
 
 This email address will be used to sign your commits, if you use it on public repository it will be visible. Github offers you the possibility to have a private email  associated with your commits (you can't use it to receive mails.)
 #### Get a private email address 
-1.  In the upper-right corner of any page, click your profile photo, then click **Settings**.
+1. In the upper-right corner of any page, click your profile photo, then click **Settings**.
 2. In the "Access" section of the sidebar, click  **Emails**.
 3. To keep your email address private when performing web-based Git operations, click **Keep my email addresses private**.![Image of checkbox to keep your email address private](https://docs.github.com/assets/cb-31265/images/help/settings/email_privacy.png)
 4. Copy the email address (number-name@users.noreply.github.com) when you need to configure your git client. 
@@ -29,7 +29,7 @@ If you are already using a specific git client, you can continue using this one.
 ![Video explaining how to install smartgit](https://github.com/Estia-1a/VersionControl-101/blob/main/ressources/TutoSmartGit.gif)
 
 ## First Project - your GitHub page 
-Your first project will be to create you personal page on GitHub. We invite you to create your public profile, you are free to select the content and the design your page as you wish. However, this page will be public, and you are producing it in the context of a class. **Stay classy**
+Your first project will be to create your personal page on GitHub. We invite you to create your public profile, you are free to select the content and the design your page as you wish. However, this page will be public, and you are producing it in the context of a class. **Stay classy**
 
 > The aim of the project is to try hands on the concepts seen in class : 
     - Staging modifications
