@@ -66,21 +66,23 @@ This will be my home page
   - [ ] 2.1) First Commits : Index.html
   - [ ] 2.2) Create a bare index.html (just the basic structure with no content)
   - [ ] 2.3) Add and commit some elements about you (Your name, a short bio)
-  - [ ] 2.4) Add and commit some more elements about you (Your name, a short bio)
-- [ ] 3. First Branch : Style
-  - [ ] 3.1) Create a branch name style and check it out
-  - [ ] 3.2) Create an empty style.css file and commit it.
-  - [ ] 3.3) Add some style to your page and commit them
-- [ ] 4. First fast-forward Merge
-  - [ ] 4.1) Go back to the main Branch
-  - [ ] 4.2) Merge Style into main ( fast-forward )
-  - [ ] 4.3) include the css into your html
-  - [ ] 4.4) Commit the new index.html
-- [ ] 5. First Merge-Commit
-  - [ ] 5.1) checkout the branch style
-  - [ ] 5.2) Add some more style and commit
-  - [ ] 5.3) checkout the branch main
-  - [ ] 5.4) Merge the change from style
+  - [ ] 2.4) Add and commit some more elements about you (Formation, Experience ... )
+- [ ] 3. Unlinear History 
+  - [ ] 3.1) First Branch : Style
+    - [ ] 3.1.1) Create a branch name style and check it out
+    - [ ] 3.1.2) Create an empty style.css file and commit it.
+    - [ ] 3.1.3) Add some style to your page and commit them
+  - [ ] 3.2) First fast-forward Merge
+    - [ ] 3.2.1) Go back to the main Branch
+    - [ ] 3.2.2) Merge Style into main ( fast-forward )
+    - [ ] 3.2.3) include the css into your html
+    - [ ] 3.2.4) Commit the new index.html
+  - [ ] 3.3. First Merge-Commit
+    - [ ] 3.3.1) checkout the branch style
+    - [ ] 3.3.2) Add some more style and commit
+    - [ ] 3.3.3) checkout the branch main
+    - [ ] 3.3.4) Merge the change from style
+ - [ ] 3. Remote Repository
 ```
 
 ### Linear History 
@@ -129,9 +131,8 @@ flowchart BT
    E --> F(Miscellanous)
 ```
 
-
 ### Unlinear History 
-#### Branches 
+#### Branch and fast foward
 [![](https://mermaid.ink/img/pako:eNpdkm9r2zAQxr_KoVFwRzJWxsrmrYEkdpqOFcqyl94LWTrFYvoTpDNtKf3ulWWNwPTGuud393Cn8wsTXiKrmTL-UQw8EPz81TlIJ479MfDTAMJbqynOqtQBBWnvYPMbZunOaao-Xyt-ffW9D6sp1NyUsktYLlewrr5cfeV95q090TM88CNO0Y8xEnAHmFXtJD59GMiay9l7ncs3lfioPmEuOPxFg-TddF9LiRKitwg9j1rAVAmRwihoDAjkgQacVenFaNFRMd5k4231gCF6l9q9c8oXts2sqXY-WD7NWvQm623VPp0waHQCC2gz2FX3Ogo0hjs_xoIuLmCX6W01D749HM7oNqN9tcndnxE6-d8S-sCdGLBsYTqWR8Kwus-f93_g5ia1cMbJXcS4Sp4z2meUjTsnDI-xOMC-XTffitagyjEo72j5iPo4UN17IzEslDamfqek6hxbMIvpcbRMv87L5Nyx9NIWO1anq0TFR0Md69xrSh1PkhO2UpMPrFbcRFwwPpI_PDvB6rQu_JfUaJ7mtSXr9Q249tNO)](https://mermaid.live/edit#pako:eNpdkm9r2zAQxr_KoVFwRzJWxsrmrYEkdpqOFcqyl94LWTrFYvoTpDNtKf3ulWWNwPTGuud393Cn8wsTXiKrmTL-UQw8EPz81TlIJ479MfDTAMJbqynOqtQBBWnvYPMbZunOaao-Xyt-ffW9D6sp1NyUsktYLlewrr5cfeV95q090TM88CNO0Y8xEnAHmFXtJD59GMiay9l7ncs3lfioPmEuOPxFg-TddF9LiRKitwg9j1rAVAmRwihoDAjkgQacVenFaNFRMd5k4231gCF6l9q9c8oXts2sqXY-WD7NWvQm623VPp0waHQCC2gz2FX3Ogo0hjs_xoIuLmCX6W01D749HM7oNqN9tcndnxE6-d8S-sCdGLBsYTqWR8Kwus-f93_g5ia1cMbJXcS4Sp4z2meUjTsnDI-xOMC-XTffitagyjEo72j5iPo4UN17IzEslDamfqek6hxbMIvpcbRMv87L5Nyx9NIWO1anq0TFR0Md69xrSh1PkhO2UpMPrFbcRFwwPpI_PDvB6rQu_JfUaJ7mtSXr9Q249tNO)
 *Commit graph with the main branch, the star indicate the HEAD*
 - Create a branch named CSS 
@@ -146,10 +147,7 @@ flowchart BT
 - Merge the modification from css into master 
 [![](https://mermaid.ink/img/pako:eNpdkttq3DAQhl9lUG-cslsaSkPrJAu7a28ONBC6uXQuZGm0FtVhkcYkIeTdK8sqCdWNNN8_86MZ6ZUJL5HVTBn_JAYeCH797hykFcf-EPhxAOGt1RRnKnVAQdo72DzAjG6cpur7meJnpxd9WE2h5qaUncByuYJ19eP0J--z3tojvcA9P-AU3Y6RgDvATLWT-PxlIGtOZu91Lt9U4qv6hrlg_wcNknfTeS0lSojeIvQ8agFTJUQKo6AxIJAHGnCm0ovRoqNivMnG2-oeQ_QuXffGKV-0bdaaaueD5VOvhTeZt1X7fMSg0QksQpuFXXWno0BjuPNjLNIuS1fV3PV2vy_8KvPrapPv_c7Ryf_G3wfuxIBl_tOyPBKG1V3ePj_C5WVyepdFjKtk-JFn184Jw2Ms5XDdrpvzwhpUOQblHS2fUB8GqntvJIaF0sbUn5RUnWMLZjHNRMv0Y14n546lAVvsWJ2OEhUfDXWsc28pdTxKTthKTT6wWnETccH4SH7_4gSr0yvhv6RG89SsLVlvfwEOstIS)](https://mermaid.live/edit#pako:eNpdkttq3DAQhl9lUG-cslsaSkPrJAu7a28ONBC6uXQuZGm0FtVhkcYkIeTdK8sqCdWNNN8_86MZ6ZUJL5HVTBn_JAYeCH797hykFcf-EPhxAOGt1RRnKnVAQdo72DzAjG6cpur7meJnpxd9WE2h5qaUncByuYJ19eP0J--z3tojvcA9P-AU3Y6RgDvATLWT-PxlIGtOZu91Lt9U4qv6hrlg_wcNknfTeS0lSojeIvQ8agFTJUQKo6AxIJAHGnCm0ovRoqNivMnG2-oeQ_QuXffGKV-0bdaaaueD5VOvhTeZt1X7fMSg0QksQpuFXXWno0BjuPNjLNIuS1fV3PV2vy_8KvPrapPv_c7Ryf_G3wfuxIBl_tOyPBKG1V3ePj_C5WVyepdFjKtk-JFn184Jw2Ms5XDdrpvzwhpUOQblHS2fUB8GqntvJIaF0sbUn5RUnWMLZjHNRMv0Y14n546lAVvsWJ2OEhUfDXWsc28pdTxKTthKTT6wWnETccH4SH7_4gSr0yvhv6RG89SsLVlvfwEOstIS)
 *Css was ahead from master it should result in a fastfoward*
-
-
-
-
+#### Branch and merge commit 
 
 ### Working with a Remote
 For now, you only have a local project.
@@ -168,15 +166,8 @@ This step will explain how to `push` your project to a remote repository on GitH
 #### Git Push
 1. Go back to smartgit, in your local repository.
 2. In the menu Remote > Add 
-#### Readme
- If you have correctly created your README.md file at the top of your repository, GitHub will display it when you open your repository on github.com. 
 
 #### Cloning 
 1. Commit and push all your change. 
 2. **Delete your local repository**
 3. Clone the project back from github
-
-
-#### Bonus
-- modify a commit message : Come back to your commits and add more information to your commits message 
-- amend a commit : Check your last commit and 
