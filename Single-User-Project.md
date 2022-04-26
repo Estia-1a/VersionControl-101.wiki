@@ -119,16 +119,19 @@ flowchart BT
    B --> C(Personal Info)
    C --> D(Formation)
    D --> E(Experience)
-   E --> F(Skeleton)
+   E --> F(Miscellanous)
 ```
 
 Things to try : 
 - modify a commit message : Come back to your commits and add more information to your commits message 
-- amend a commit : 
-
+- amend a commit : Check your last commit and 
 
 #### Branches 
-
+- Create a branch named CSS 
+- Checkout that branch
+- Add a CSS file and commit
+- Add some CSS and commit
+- 
 
 
 
