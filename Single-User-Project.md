@@ -1,12 +1,12 @@
 # Version Control System - Activity 1 
-## Mise en place 
+## Setup
 
-### Github account creation 
-*note*: if you already have a personal github account you use it, you can link it with your estia address to get the [benefits](https://education.github.com/pack#offers) of being a students 
+### GitHub account creation 
+*note*: if you already have a personal GitHub account you can use it, you can link it with your Estia address to get the [benefits](https://education.github.com/pack#offers) of being a students 
 1. Go to [github.com](https://github.com/signup) and create an account using your **estia email address** 
 2. You can select students
 
-this email address will be used to sign your commits, if you use it on public repository it will be visible. Github offers you the possibility to have a private email  associated with your commits (you can't use it to receive mails.)
+This email address will be used to sign your commits, if you use it on public repository it will be visible. Github offers you the possibility to have a private email  associated with your commits (you can't use it to receive mails.)
 #### Get a private email address 
 1.  In the upper-right corner of any page, click your profile photo, then click **Settings**.
 2. In the "Access" section of the sidebar, click  **Emails**.
@@ -14,13 +14,13 @@ this email address will be used to sign your commits, if you use it on public re
 4. Copy the email address (number-name@users.noreply.github.com) when you need to configure your git client. 
 ### Git Client Installation
 
-If you are already using a specific git client, you can continue using this one. Otherwise we invite you to use smartgit. 
+If you are already using a specific git client, you can continue using this one. Otherwise, we invite you to use Smartgit. 
 
 #### Instruction 
 1. **Download:** the [portable bundle](https://www.syntevo.com/downloads/smartgit/smartgit-portable-21_2_2.7z)
-2. **Unpack:**   unzip the downloaded 7z file into an arbitrary directory of your choice (depending on the available space on your computer, you may prefere `C:/programs/`)
+2. **Unpack:**   unzip the downloaded 7z file into an arbitrary directory of your choice (depending on the available space on your computer, you may prefer `C:/programs/`)
  3. **Start**: Once unzipped : launch `smartgit.exe` in the `bin`  folder 
- 4. **License**: Select the non commercial use only (third option). Wait 10 seconds, confirm and agree
+ 4. **License**: Select the non-commercial use only (third option). Wait 10 seconds, confirm and agree
  5. **User Info:** 
     - *User Name* will be used to sign your commits : Type your name or alias. Remember that this is what teachers will see when you commit. (And the rest of the world  on public project). 
     - *Email address* Use the email address of your [github account]. Prefer your estia address or the private address provided by github as it will help keep track of your production when submitting the Projet Génie Info. 
@@ -29,7 +29,7 @@ If you are already using a specific git client, you can continue using this one.
 
 ## First Project - your github page 
 
-Your first project will be to create you personal page on Github. We invite you to create your public profile, you are free to select the content and the design your page as you wish. However this page will be public and you are producing it in the context of a class. **Stay classy**
+Your first project will be to create you personal page on Github. We invite you to create your public profile, you are free to select the content and the design your page as you wish. However, this page will be public, and you are producing it in the context of a class. **Stay classy**
 
 > The aim of the project is to try hands on the concepts seen in class : 
     - Staging modifications
@@ -45,11 +45,11 @@ Your first project will be to create you personal page on Github. We invite you 
 2. Select a folder 
 
 #### Your first commit 
-Your first commit will be a readme file. 
+Your first commit will be a README file. 
 A README is a text file that introduces and explains a project. It contains information that is commonly required to understand what the project is about. 
 It should explain how to install, use or contribute to your project. 
 
-It should be the first file you create on a project as it will give you the habit of documenting your projects. Readme are usually written in a format call [markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) that allows you to easily write formatted text with a text editor. 
+It should be the first file you create on a project as it will give you the habit of documenting your projects. README are usually written in a format call [markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) that allows you to easily write formatted text with a text editor. 
 
 Today, we will use it to mark what we have to do for this activity. 
 
@@ -87,7 +87,7 @@ This will be my home page
 - Commit the staged modification, give this commit a meaningful comment 
 - 
 #### Create the webpage 
-- Add a basic html skeleton 
+- Add a basic HTML skeleton 
 ```html
 <!DOCTYPE html>
 <html lang="fr" dir="ltr">
