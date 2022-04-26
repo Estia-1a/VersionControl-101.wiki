@@ -103,10 +103,10 @@ This will be my home page
 
 ```mermaid
 flowchart BT
-   Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page)
-   A --> B(c0f3ee<br>Skeleton)
+   Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
+   A --> B(c0f3ee<br>Skeleton<br>Added some basic html structure to the html document)
 ```
-#### Add some content
+#### Linear History : Add some content and commit regularly 
 - Add some content about you ( Personal Info, Formation, Experience, )
 - Stage 
 - Commit 
@@ -114,16 +114,23 @@ flowchart BT
 
 ```mermaid
 flowchart BT
-   Init(Initial commit) --> A(Empty Page)
-   A --> B(Skeleton)
+   Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
+   A --> B(c0f3ee<br>Skeleton<br>Added some basic html structure to the html document)
    B --> C(Personal Info)
    C --> D(Formation)
    D --> E(Experience)
    E --> F(Skeleton)
-   
 ```
 
-#### 
+Things to try : 
+- modify a commit message : Come back to your commits and add more information to your commits message 
+- amend a commit : 
+
+
+#### Branches 
+
+
+
 
 
 ### Create an Empty project on Github
