@@ -88,7 +88,7 @@ This will be my home page
 ### Local Repository
 - Stage the README file
 - Commit it with meaningful comment
-- Modify your README File to check first and second box
+- Modify your README file to check first and second box
 - Stage and commit it
 
 ### Linear History 
@@ -177,6 +177,6 @@ This step will explain how to `push` your project to a remote repository on GitH
 2. **Delete your local repository**
 3. Clone the project back from github
 
-#### Bonus
+### Bonus
 - modify a commit message : Come back to your commits and add more information to your commits message 
 - amend a commit : Check your last commit and 
