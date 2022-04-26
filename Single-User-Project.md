@@ -86,7 +86,6 @@ This will be my home page
 - Create an empty file called index.html
 - Stage the newly created file `index.html`
 - Commit the staged modification, give this commit a meaningful comment 
-- Push your changes to GitHub
 
 #### Create the webpage 
 - Add a basic HTML skeleton 
@@ -152,10 +151,16 @@ Things to try :
 
 
 ### Create an Empty project on Github
+For now, you only have a local project.
+This step will explain how to `push` your project to a remote repository on GitHub.
+
 #### Git Push
+**WILLIAM EDIT** 
+*I usually clone the empty repository so that after I can simply push without getting into the settings anymore. Not sure how to link a local repo with a remote origin in smartgit. I will try in the afternoon if this section is still empty*
+
 
 #### Readme
- If you have correctly created your README.md file at the top of your repository, Github will display it when you open your repository on github.com. 
+ If you have correctly created your README.md file at the top of your repository, GitHub will display it when you open your repository on github.com. 
 
 #### Cloning 
 1. Commit and push all your change. 
