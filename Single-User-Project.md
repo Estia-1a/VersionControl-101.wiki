@@ -24,7 +24,8 @@ If you are already using a specific git client, you can continue using this one.
  5. **User Info:** 
     - *User Name* will be used to sign your commits : Type your name or alias. Remember that this is what teachers will see when you commit. (And the rest of the world  on public project). 
     - *Email address* Use the email address of your [github account]. Prefer your estia address or the private address provided by github as it will help keep track of your production when submitting the Projet Génie Info. 
-<!-- 6. **ssh client:**  -->
+ 6. **ssh client:**  Use smartGit as SSH client
+ 7. 
   
 
 ## First Project - your GitHub page 
@@ -58,13 +59,14 @@ Today, we will use it to mark what we have to do for this activity.
 This will be my home page
 
 ## ToDo list
- - [ ] 1. README
+ - [ ] 1. Local Repository 
   - [ ] 1.1) Create your first commit with this Readme
   - [ ] 1.2) Amend the previous commit to check the first and second box.
-- [ ] 2. First Commits : Index.html
-  - [ ] 2.1) Create a bare index.html (just the basic structure with no content)
-  - [ ] 2.2) )Add and commit some elements about you (Your name, a short bio)
-  - [ ] 2.3) Add and commit some more elements about you (Your name, a short bio)
+- [ ] 2. Linear History 
+  - [ ] 2.1) First Commits : Index.html
+  - [ ] 2.2) Create a bare index.html (just the basic structure with no content)
+  - [ ] 2.3) Add and commit some elements about you (Your name, a short bio)
+  - [ ] 2.4) Add and commit some more elements about you (Your name, a short bio)
 - [ ] 3. First Branch : Style
   - [ ] 3.1) Create a branch name style and check it out
   - [ ] 3.2) Create an empty style.css file and commit it.
