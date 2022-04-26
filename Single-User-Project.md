@@ -39,7 +39,6 @@ Your first project will be to create you personal page on GitHub. We invite you 
 
 1. You will start **locally** by iteratively modifying your page : **the goal is to make small changes and commits regularly to handle the concepts,** not creating the page in one go. 
 2. You will then work with a remote repository on GitHub. This repository will have a *specific name*  if you want it to work as your public page.
-3. 
 
 ### Start from scratch 
 1. Create an empty folder named `githubPage` in your preferred directory (where you want your projects to be stored, maybe document/1a/info/)
@@ -59,14 +58,14 @@ Today, we will use it to mark what we have to do for this activity.
 This will be my home page
 
 ## ToDo list
-- [ ] README
+1. [ ] README
   - [ ] Create your first commit with this Readme
   - [ ] Amend the previous commit to check the first and second box.
-- [ ] First Commits : Index.html
+2. [ ] First Commits : Index.html
   - [ ] Create a bare index.html (just the basic structure with no content)
   - [ ] Add and commit some elements about you (Your name, a short bio)
   - [ ] Add and commit some more elements about you (Your name, a short bio)
-- [ ] First Branch : Style
+3. [ ] First Branch : Style
   - [ ] Create a branch name style and check it out
   - [ ] Create an empty style.css file and commit it.
   - [ ] Add some style to your page and commit them
@@ -83,6 +82,7 @@ This will be my home page
 ```
 
 ### Linear History 
+You will learn to make change and commit them regularly. Commits will follow one another in a linear 
 #### Create an empty webpage
 - Create an empty file called index.html
 - Stage the newly created file `index.html`
@@ -127,9 +127,7 @@ flowchart BT
    E --> F(Miscellanous)
 ```
 
-Things to try : 
-- modify a commit message : Come back to your commits and add more information to your commits message 
-- amend a commit : Check your last commit and 
+
 ### Unlinear History 
 #### Branches 
 [![](https://mermaid.ink/img/pako:eNpdkm9r2zAQxr_KoVFwRzJWxsrmrYEkdpqOFcqyl94LWTrFYvoTpDNtKf3ulWWNwPTGuud393Cn8wsTXiKrmTL-UQw8EPz81TlIJ479MfDTAMJbqynOqtQBBWnvYPMbZunOaao-Xyt-ffW9D6sp1NyUsktYLlewrr5cfeV95q090TM88CNO0Y8xEnAHmFXtJD59GMiay9l7ncs3lfioPmEuOPxFg-TddF9LiRKitwg9j1rAVAmRwihoDAjkgQacVenFaNFRMd5k4231gCF6l9q9c8oXts2sqXY-WD7NWvQm623VPp0waHQCC2gz2FX3Ogo0hjs_xoIuLmCX6W01D749HM7oNqN9tcndnxE6-d8S-sCdGLBsYTqWR8Kwus-f93_g5ia1cMbJXcS4Sp4z2meUjTsnDI-xOMC-XTffitagyjEo72j5iPo4UN17IzEslDamfqek6hxbMIvpcbRMv87L5Nyx9NIWO1anq0TFR0Md69xrSh1PkhO2UpMPrFbcRFwwPpI_PDvB6rQu_JfUaJ7mtSXr9Q249tNO)](https://mermaid.live/edit#pako:eNpdkm9r2zAQxr_KoVFwRzJWxsrmrYEkdpqOFcqyl94LWTrFYvoTpDNtKf3ulWWNwPTGuud393Cn8wsTXiKrmTL-UQw8EPz81TlIJ479MfDTAMJbqynOqtQBBWnvYPMbZunOaao-Xyt-ffW9D6sp1NyUsktYLlewrr5cfeV95q090TM88CNO0Y8xEnAHmFXtJD59GMiay9l7ncs3lfioPmEuOPxFg-TddF9LiRKitwg9j1rAVAmRwihoDAjkgQacVenFaNFRMd5k4231gCF6l9q9c8oXts2sqXY-WD7NWvQm623VPp0waHQCC2gz2FX3Ogo0hjs_xoIuLmCX6W01D749HM7oNqN9tcndnxE6-d8S-sCdGLBsYTqWR8Kwus-f93_g5ia1cMbJXcS4Sp4z2meUjTsnDI-xOMC-XTffitagyjEo72j5iPo4UN17IzEslDamfqek6hxbMIvpcbRMv87L5Nyx9NIWO1anq0TFR0Md69xrSh1PkhO2UpMPrFbcRFwwPpI_PDvB6rQu_JfUaJ7mtSXr9Q249tNO)
@@ -166,8 +164,8 @@ This step will explain how to `push` your project to a remote repository on GitH
 
 
 #### Git Push
-*I usually clone the empty repository so that after I can simply push without getting into the settings anymore. Not sure how to link a local repo with a remote origin in smartgit. I will try in the afternoon if this section is still empty*
-1. Open 
+1. Go back to smartgit, in your local repository.
+2. In the menu Remote > Add 
 #### Readme
  If you have correctly created your README.md file at the top of your repository, GitHub will display it when you open your repository on github.com. 
 
@@ -177,3 +175,6 @@ This step will explain how to `push` your project to a remote repository on GitH
 3. Clone the project back from github
 
 
+#### Bonus
+- modify a commit message : Come back to your commits and add more information to your commits message 
+- amend a commit : Check your last commit and 
