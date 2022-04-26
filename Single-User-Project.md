@@ -113,6 +113,8 @@ flowchart BT
 - Commit 
 - Repeat until you have 
 
+![](https://mermaid.ink/img/pako:eNo1kNtqAjEQhl9lyNUKWiql0i4ieFjBQkGwl3szJrMamoMkE6qI795str2b-f4Dk9yF9IpELTrjf-QZA8Pqq3UAsHOaq9dZh7Pp_BgW_arRgPTWah7BZLKAZfU2fcdj0Rt74Rvs8UT99pEiAzqgQrVTdH06szWjUr0s6VUln7sXKv7DNxli7_p5qRQpiN4SHDFqCX0QIockOQUC9sBnGqjyMllyPPSuSu-62lOI3uVjd67zg7Qu0qba-mCRtXcD3hTcVM31QkGTkzTwpvBt9amjJGPQ-RRHYiws5bhW-b_uva8V-RJLrajzqKjDZLgVrXtka7ooZGqUZh9E3aGJNBaY2B9uToo6P4f-TRuNp4D2z_X4BUD9g8o)
+%%
 ```mermaid
 flowchart BT
    Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
@@ -122,13 +124,15 @@ flowchart BT
    D --> E(Experience)
    E --> F(Miscellanous)
 ```
+%%
 
 Things to try : 
 - modify a commit message : Come back to your commits and add more information to your commits message 
 - amend a commit : Check your last commit and 
 ### Unlinear History 
 #### Branches 
-[![](https://mermaid.ink/img/pako:eNo1kFtrAjEQhf_KkKcVtFRKpZUqeFnBgiC0j9uHMZnV0FwkmVBF_O_NZtunzHznzGEmNyG9IjEVrfE_8oSBYfnZOADYOs3V86TFyfjtEOZdq9GA9NZqHsBoNIdF9TJ-xUPRa3vmK-zxSF33niIDOqBCtVN0eTixNYMSvSjTy0o-tk9U_B_fZIi96-qFUqQgektwwKgldIMQOSTJKRCwBz5RT5WXyZLjPndZclfVnkL0Li-7da3vpVWR1tXGB4usvevxuuC6qi9nCpqcpJ7XhW-qnY6SjEHnU-wVi5EpzHfl-YLZLNsaJ4bCUk7WKn_lrTM2Ii9pqRHTXCpqMRluROPu2ZrOCplqpdkHMW3RRBoKTOw_rk6Kab6U_k1rjceA9s91_wVtsYyP)](https://mermaid.live/edit#pako:eNo1kFtrAjEQhf_KkKcVtFRKpZUqeFnBgiC0j9uHMZnV0FwkmVBF_O_NZtunzHznzGEmNyG9IjEVrfE_8oSBYfnZOADYOs3V86TFyfjtEOZdq9GA9NZqHsBoNIdF9TJ-xUPRa3vmK-zxSF33niIDOqBCtVN0eTixNYMSvSjTy0o-tk9U_B_fZIi96-qFUqQgektwwKgldIMQOSTJKRCwBz5RT5WXyZLjPndZclfVnkL0Li-7da3vpVWR1tXGB4usvevxuuC6qi9nCpqcpJ7XhW-qnY6SjEHnU-wVi5EpzHfl-YLZLNsaJ4bCUk7WKn_lrTM2Ii9pqRHTXCpqMRluROPu2ZrOCplqpdkHMW3RRBoKTOw_rk6Kab6U_k1rjceA9s91_wVtsYyP)
+![](https://mermaid.ink/img/pako:eNo1kFtrAjEQhf_KkKcVtFRKpZUqeFnBgiC0j9uHMZnV0FwkmVBF_O_NZtunzHznzGEmNyG9IjEVrfE_8oSBYfnZOADYOs3V86TFyfjtEOZdq9GA9NZqHsBoNIdF9TJ-xUPRa3vmK-zxSF33niIDOqBCtVN0eTixNYMSvSjTy0o-tk9U_B_fZIi96-qFUqQgektwwKgldIMQOSTJKRCwBz5RT5WXyZLjPndZclfVnkL0Li-7da3vpVWR1tXGB4usvevxuuC6qi9nCpqcpJ7XhW-qnY6SjEHnU-wVi5EpzHfl-YLZLNsaJ4bCUk7WKn_lrTM2Ii9pqRHTXCpqMRluROPu2ZrOCplqpdkHMW3RRBoKTOw_rk6Kab6U_k1rjceA9s91_wVtsYyP)
+%%
 ```mermaid
 flowchart BT
    Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
@@ -139,10 +143,49 @@ flowchart BT
    E --> F(Miscellanous)
    master>Master] ==> F
 ```
+%%
+
 - Create a branch named CSS 
 - Checkout that branch
 - Add a CSS file and commit
 - Add some CSS and commit
+%%
+```mermaid
+flowchart BT
+   Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
+   A --> B(c0f3ee<br>Skeleton<br>Added some basic html structure to the html document)
+   B --> C(Personal Info)
+   C --> D(Formation)
+   D --> E(Experience)
+   E --> F(Miscellanous)
+   master>Master] ==> F
+```
+%%
+```mermaid
+flowchart BT
+
+subgraph commits
+
+direction bt
+
+Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
+
+A --> B(c0f3ee<br>Skeleton<br>Added some basic html structure to the html document)
+
+B --> C(Personal Info)
+
+C --> D(Formation)
+
+D --> E(Experience)
+
+E --> F(Miscellanous)
+
+end
+
+master>Master] ==> F
+
+css>CSS] ==> F
+```
 - Checkout the main/master branch
 
 
