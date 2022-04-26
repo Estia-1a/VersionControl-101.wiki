@@ -162,7 +162,6 @@ This step will explain how to `push` your project to a remote repository on GitH
 3. Copy the resulting url : 
   - For the username dhmmasson, the url looks like that : https://github.com/dhmmasson/dhmmasson.github.io.git
 
-
 #### Git Push
 1. Go back to smartgit, in your local repository.
 2. In the menu Remote > Add 
@@ -171,3 +170,7 @@ This step will explain how to `push` your project to a remote repository on GitH
 1. Commit and push all your change. 
 2. **Delete your local repository**
 3. Clone the project back from github
+
+#### Bonus
+- modify a commit message : Come back to your commits and add more information to your commits message 
+- amend a commit : Check your last commit and 
