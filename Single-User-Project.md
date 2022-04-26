@@ -5,7 +5,7 @@
 *Note*: If you already have a personal GitHub account you can use it, you can link it with your Estia address to get the [benefits](https://education.github.com/pack#offers) of being a student 
 1. Go to [github.com](https://github.com/signup) and create an account using your **estia email address** 
 2. You can select student and add your estia id card to get the benefits or skip this step and register later on [github education](https://education.github.com/)
-![Video explaining how to create a student account on github](https://github.com/Estia-1a/VersionControl-101/blob/main/ressources/GithubRegistration.gif)
+[![Video explaining how to create a student account on github](https://github.com/Estia-1a/VersionControl-101/blob/main/ressources/GithubRegistration.gif)](https://github.com/Estia-1a/VersionControl-101/raw/main/ressources/GithubRegistration.m4v)
 
 This email address will be used to sign your commits, if you use it on public repository it will be visible. Github offers you the possibility to have a private email  associated with your commits (you can't use it to receive mails.)
 #### Get a private email address 
@@ -27,7 +27,7 @@ If you are already using a specific git client, you can continue using this one.
     - *Email address* Use the email address of your [github account]. Prefer your estia address or the private address provided by github as it will help keep track of your production when submitting the Projet Génie Info. 
  6. **ssh client:**  Use smartGit as SSH client
  7. 
-![Video explaining how to install smartgit](https://github.com/Estia-1a/VersionControl-101/blob/main/ressources/TutoSmartGit.gif)
+[![Video explaining how to install smartgit](https://github.com/Estia-1a/VersionControl-101/blob/main/ressources/TutoSmartGit.gif)](https://github.com/Estia-1a/VersionControl-101/raw/main/ressources/tutoSmartGit.m4v)
 
 ## First Project - your GitHub page 
 Your first project will be to create your personal page on GitHub. We invite you to create your public profile, you are free to select the content and the design your page as you wish. However, this page will be public, and you are producing it in the context of a class. **Stay classy**
