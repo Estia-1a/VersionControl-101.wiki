@@ -84,6 +84,7 @@ This will be my home page
     - [ ] 3.3.4) Merge the change from style
  - [ ] 4. Remote Repository
 ```
+Create the file readme with .md extension.
 
 ### Local Repository
 - Stage the README file
