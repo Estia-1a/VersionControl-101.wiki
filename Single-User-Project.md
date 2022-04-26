@@ -80,6 +80,7 @@ This will be my home page
   - [ ] checkout the branch main
   - [ ] Merge the change from style
 ```
+### Linear History 
 #### Create an empty webpage
 - Create an empty file called index.html
 - Stage the newly created file `index.html`
@@ -125,13 +126,27 @@ flowchart BT
 Things to try : 
 - modify a commit message : Come back to your commits and add more information to your commits message 
 - amend a commit : Check your last commit and 
-
+### Unlinear History 
 #### Branches 
 - Create a branch named CSS 
 - Checkout that branch
 - Add a CSS file and commit
 - Add some CSS and commit
-- 
+- Checkout the main/master branch
+
+```mermaid
+flowchart BT
+   Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
+   A --> B(c0f3ee<br>Skeleton<br>Added some basic html structure to the html document)
+   B --> C(Personal Info)
+   C --> D(Formation)
+   D --> E(Experience)
+   E --> F(Miscellanous)
+   subgraph e
+     direction LR 
+     master[Master]--> F
+   end
+```
 
 
 
