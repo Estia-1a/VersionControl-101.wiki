@@ -103,9 +103,8 @@ This will be my home page
 
 ```mermaid
 flowchart BT
-   Init --> A(Empty Page)
-   A --> B(Skeleton)
-
+   Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page)
+   A --> B(c0f3ee<br>Skeleton)
 ```
 #### Add some content
 - Add some content about you ( Personal Info, Formation, Experience, )
@@ -113,6 +112,16 @@ flowchart BT
 - Commit 
 - Repeat until you have 
 
+```mermaid
+flowchart BT
+   Init(Initial commit) --> A(Empty Page)
+   A --> B(Skeleton)
+   B --> C(Personal Info)
+   C --> D(Formation)
+   D --> E(Experience)
+   E --> F(Skeleton)
+   
+```
 
 #### 
 
