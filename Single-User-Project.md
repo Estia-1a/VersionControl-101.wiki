@@ -100,9 +100,19 @@ This will be my home page
 </html>
 ```
 - Stage and commit this modification 
+
+```mermaid
+flowchart BT
+   Init --> A(Empty Page)
+   A --> B(Skeleton)
+
+```
 #### Add some content
-- Add some content about you 
-- Stage C
+- Add some content about you ( Personal Info, Formation, Experience, )
+- Stage 
+- Commit 
+- Repeat until you have 
+
 
 #### 
 
