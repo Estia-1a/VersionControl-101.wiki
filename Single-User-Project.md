@@ -22,7 +22,7 @@ If you are already using a specific git client, you can continue using this one.
  3. **Start**: Once unzipped : launch `smartgit.exe` in the `bin`  folder 
  4. **License**: Select the non-commercial use only (third option). Wait 10 seconds, confirm and agree
  5. **User Info:** 
-    - *User Name* will be used to sign your commits : Type your name or alias. Remember that this is what teachers will see when you commit. (And the rest of the world  on public project). 
+    - *User Name* will be used to sign your commits: Type your name or alias. Remember that this is what teachers will see when you commit. (And the rest of the world  on public project). 
     - *Email address* Use the email address of your [github account]. Prefer your estia address or the private address provided by github as it will help keep track of your production when submitting the Projet Génie Info. 
  6. **ssh client:**  Use smartGit as SSH client
  7. 
@@ -31,19 +31,19 @@ If you are already using a specific git client, you can continue using this one.
 ## First Project - your GitHub page 
 Your first project will be to create your personal page on GitHub. We invite you to create your public profile, you are free to select the content and the design your page as you wish. However, this page will be public, and you are producing it in the context of a class. **Stay classy**
 
-> The aim of the project is to try hands on the concepts seen in class : 
+> The aim of the project is to try hands on the concepts seen in class: 
     - Staging modifications
     - Creating Commits
     - Creating Branches
     - Merging Branches
 
 
-1. You will start **locally** by iteratively modifying your page : **the goal is to make small changes and commits regularly to handle the concepts,** not creating the page in one go. 
+1. You will start **locally** by iteratively modifying your page: **the goal is to make small changes and commits regularly to handle the concepts,** not creating the page in one go. 
 2. You will then work with a remote repository on GitHub. This repository will have a *specific name*  if you want it to work as your public page.
 
 ### Start from scratch 
 1. Create an empty folder named `githubPage` in your preferred directory (where you want your projects to be stored, maybe document/1a/info/)
-2. in the menu : Repository > Add or Create Select the folder you created 
+2. In the menu: Repository > Add or Create - Select the folder you created 
 
 #### Your first commit 
 Your first commit will be a README file. 
@@ -63,14 +63,14 @@ This will be my home page
   - [ ] 1.1) Create your first commit with this Readme
   - [ ] 1.2) Amend the previous commit to check the first and second box.
 - [ ] 2. Linear History 
-  - [ ] 2.1) First Commits : Index.html
+  - [ ] 2.1) First Commits: index.html
   - [ ] 2.1.1) Create a bare index.html (just the basic structure with no content)
   - [ ] 2.1.2) Add and commit some elements about you (Your name, a short bio)
   - [ ] 2.1.3) Add and commit some more elements about you (Formation, Experience ... )
 - [ ] 3. Unlinear History 
-  - [ ] 3.1) First Branch : Style
+  - [ ] 3.1) First Branch: Style
     - [ ] 3.1.1) Create a branch name style and check it out
-    - [ ] 3.1.2) Create an empty style.css file and commit it.
+    - [ ] 3.1.2) Create an empty style.css file and commit it
     - [ ] 3.1.3) Add some style to your page and commit them
   - [ ] 3.2) First fast-forward Merge
     - [ ] 3.2.1) Go back to the main Branch
@@ -84,12 +84,12 @@ This will be my home page
     - [ ] 3.3.4) Merge the change from style
  - [ ] 4. Remote Repository
 ```
-Create the file readme with .md extension.
+Create the file Readme with .md extension.
 
 ### Local Repository
-- Stage the README file
+- Stage the Readme.md file
 - Commit it with meaningful comment
-- Modify your README file to check first and second box
+- Modify your Readme file to check first and second box
 - Stage and commit it
 
 ### Linear History 
@@ -156,6 +156,7 @@ flowchart BT
 - Commit new index.html
 [![](https://mermaid.ink/img/pako:eNpdkttq3DAQhl9lUG-cslsaSkPrJAu7a28ONBC6uXQuZGm0FtVhkcYkIeTdK8sqCdWNNN8_86MZ6ZUJL5HVTBn_JAYeCH797hykFcf-EPhxAOGt1RRnKnVAQdo72DzAjG6cpur7meJnpxd9WE2h5qaUncByuYJ19eP0J--z3tojvcA9P-AU3Y6RgDvATLWT-PxlIGtOZu91Lt9U4qv6hrlg_wcNknfTeS0lSojeIvQ8agFTJUQKo6AxIJAHGnCm0ovRoqNivMnG2-oeQ_QuXffGKV-0bdaaaueD5VOvhTeZt1X7fMSg0QksQpuFXXWno0BjuPNjLNIuS1fV3PV2vy_8KvPrapPv_c7Ryf_G3wfuxIBl_tOyPBKG1V3ePj_C5WVyepdFjKtk-JFn184Jw2Ms5XDdrpvzwhpUOQblHS2fUB8GqntvJIaF0sbUn5RUnWMLZjHNRMv0Y14n546lAVvsWJ2OEhUfDXWsc28pdTxKTthKTT6wWnETccH4SH7_4gSr0yvhv6RG89SsLVlvfwEOstIS)](https://mermaid.live/edit#pako:eNpdkttq3DAQhl9lUG-cslsaSkPrJAu7a28ONBC6uXQuZGm0FtVhkcYkIeTdK8sqCdWNNN8_86MZ6ZUJL5HVTBn_JAYeCH797hykFcf-EPhxAOGt1RRnKnVAQdo72DzAjG6cpur7meJnpxd9WE2h5qaUncByuYJ19eP0J--z3tojvcA9P-AU3Y6RgDvATLWT-PxlIGtOZu91Lt9U4qv6hrlg_wcNknfTeS0lSojeIvQ8agFTJUQKo6AxIJAHGnCm0ovRoqNivMnG2-oeQ_QuXffGKV-0bdaaaueD5VOvhTeZt1X7fMSg0QksQpuFXXWno0BjuPNjLNIuS1fV3PV2vy_8KvPrapPv_c7Ryf_G3wfuxIBl_tOyPBKG1V3ePj_C5WVyepdFjKtk-JFn184Jw2Ms5XDdrpvzwhpUOQblHS2fUB8GqntvJIaF0sbUn5RUnWMLZjHNRMv0Y14n546lAVvsWJ2OEhUfDXWsc28pdTxKTthKTT6wWnETccH4SH7_4gSr0yvhv6RG89SsLVlvfwEOstIS)
 *Css was ahead from master it should result in a fastfoward*
+
 #### Branch and merge commit 
 
 ### Working with a Remote
@@ -167,9 +168,9 @@ This step will explain how to `push` your project to a remote repository on GitH
 2. Create a new **public** repository named _username_.github.io, where _username_ is your username
   - Example: my username is dhmmasson, my repository is dhmmasson.github.io
   - The repository should be public 
-  - the repository should be **empty** (do not initialize this repository)
-3. Copy the resulting url : 
-  - For the username dhmmasson, the url looks like that : https://github.com/dhmmasson/dhmmasson.github.io.git
+  - The repository should be **empty** (do not initialize this repository)
+3. Copy the resulting url: 
+  - For the username dhmmasson, the url looks like that: https://github.com/dhmmasson/dhmmasson.github.io.git
 
 #### Git Push
 1. Go back to smartgit, in your local repository.
@@ -181,5 +182,5 @@ This step will explain how to `push` your project to a remote repository on GitH
 3. Clone the project back from github
 
 ### Bonus
-- modify a commit message : Come back to your commits and add more information to your commits message 
-- amend a commit : Check your last commit and 
+- Modify a commit message: Come back to your commits and add more information to your commits message 
+- Amend a commit: Check your last commit and 
