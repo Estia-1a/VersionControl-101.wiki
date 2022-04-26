@@ -128,12 +128,7 @@ Things to try :
 - amend a commit : Check your last commit and 
 ### Unlinear History 
 #### Branches 
-- Create a branch named CSS 
-- Checkout that branch
-- Add a CSS file and commit
-- Add some CSS and commit
-- Checkout the main/master branch
-
+[![](https://mermaid.ink/img/pako:eNo1kFtrAjEQhf_KkKcVtFRKpZUqeFnBgiC0j9uHMZnV0FwkmVBF_O_NZtunzHznzGEmNyG9IjEVrfE_8oSBYfnZOADYOs3V86TFyfjtEOZdq9GA9NZqHsBoNIdF9TJ-xUPRa3vmK-zxSF33niIDOqBCtVN0eTixNYMSvSjTy0o-tk9U_B_fZIi96-qFUqQgektwwKgldIMQOSTJKRCwBz5RT5WXyZLjPndZclfVnkL0Li-7da3vpVWR1tXGB4usvevxuuC6qi9nCpqcpJ7XhW-qnY6SjEHnU-wVi5EpzHfl-YLZLNsaJ4bCUk7WKn_lrTM2Ii9pqRHTXCpqMRluROPu2ZrOCplqpdkHMW3RRBoKTOw_rk6Kab6U_k1rjceA9s91_wVtsYyP)](https://mermaid.live/edit#pako:eNo1kFtrAjEQhf_KkKcVtFRKpZUqeFnBgiC0j9uHMZnV0FwkmVBF_O_NZtunzHznzGEmNyG9IjEVrfE_8oSBYfnZOADYOs3V86TFyfjtEOZdq9GA9NZqHsBoNIdF9TJ-xUPRa3vmK-zxSF33niIDOqBCtVN0eTixNYMSvSjTy0o-tk9U_B_fZIi96-qFUqQgektwwKgldIMQOSTJKRCwBz5RT5WXyZLjPndZclfVnkL0Li-7da3vpVWR1tXGB4usvevxuuC6qi9nCpqcpJ7XhW-qnY6SjEHnU-wVi5EpzHfl-YLZLNsaJ4bCUk7WKn_lrTM2Ii9pqRHTXCpqMRluROPu2ZrOCplqpdkHMW3RRBoKTOw_rk6Kab6U_k1rjceA9s91_wVtsYyP)
 ```mermaid
 flowchart BT
    Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
@@ -142,11 +137,15 @@ flowchart BT
    C --> D(Formation)
    D --> E(Experience)
    E --> F(Miscellanous)
-   subgraph e
-     direction LR 
-     master[Master]--> F
-   end
+   master>Master] ==> F
 ```
+- Create a branch named CSS 
+- Checkout that branch
+- Add a CSS file and commit
+- Add some CSS and commit
+- Checkout the main/master branch
+
+
 
 
 
