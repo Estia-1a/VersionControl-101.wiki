@@ -20,7 +20,6 @@ Basically, you should obtain one or more webpages (with only one style sheet) wi
 You can then assign issues to specific members, close issues that are done, etc. It can be useful for team members to track the progress of what has been done and what remains to be done.
 
 
-### Classroom 
 
 
 ## Evaluation
