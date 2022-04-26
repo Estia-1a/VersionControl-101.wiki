@@ -1,0 +1,179 @@
+# Version Control System - Activity 1 
+## Setup
+
+### GitHub account creation 
+*Note*: If you already have a personal GitHub account you can use it, you can link it with your Estia address to get the [benefits](https://education.github.com/pack#offers) of being a students 
+1. Go to [github.com](https://github.com/signup) and create an account using your **estia email address** 
+2. You can select students
+
+This email address will be used to sign your commits, if you use it on public repository it will be visible. Github offers you the possibility to have a private email  associated with your commits (you can't use it to receive mails.)
+#### Get a private email address 
+1.  In the upper-right corner of any page, click your profile photo, then click **Settings**.
+2. In the "Access" section of the sidebar, click  **Emails**.
+3. To keep your email address private when performing web-based Git operations, click **Keep my email addresses private**.![Image of checkbox to keep your email address private](https://docs.github.com/assets/cb-31265/images/help/settings/email_privacy.png)
+4. Copy the email address (number-name@users.noreply.github.com) when you need to configure your git client. 
+### Git Client Installation
+
+If you are already using a specific git client, you can continue using this one. Otherwise, we invite you to use Smartgit. 
+
+#### Instructions
+1. **Download:** the [portable bundle](https://www.syntevo.com/downloads/smartgit/smartgit-portable-21_2_2.7z)
+2. **Unpack:**   unzip the downloaded 7z file into an arbitrary directory of your choice (depending on the available space on your computer, you may prefer `C:/programs/`)
+ 3. **Start**: Once unzipped : launch `smartgit.exe` in the `bin`  folder 
+ 4. **License**: Select the non-commercial use only (third option). Wait 10 seconds, confirm and agree
+ 5. **User Info:** 
+    - *User Name* will be used to sign your commits : Type your name or alias. Remember that this is what teachers will see when you commit. (And the rest of the world  on public project). 
+    - *Email address* Use the email address of your [github account]. Prefer your estia address or the private address provided by github as it will help keep track of your production when submitting the Projet Génie Info. 
+<!-- 6. **ssh client:**  -->
+  
+
+## First Project - your GitHub page 
+Your first project will be to create you personal page on GitHub. We invite you to create your public profile, you are free to select the content and the design your page as you wish. However, this page will be public, and you are producing it in the context of a class. **Stay classy**
+
+> The aim of the project is to try hands on the concepts seen in class : 
+    - Staging modifications
+    - Creating Commits
+    - Creating Branches
+    - Merging Branches
+
+
+1. You will start **locally** by iteratively modifying your page : **the goal is to make small changes and commits regularly to handle the concepts,** not creating the page in one go. 
+2. You will then work with a remote repository on GitHub. This repository will have a *specific name*  if you want it to work as your public page.
+3. 
+
+### Start from scratch 
+1. Create an empty folder named `githubPage` in your preferred directory (where you want your projects to be stored, maybe document/1a/info/)
+2. in the menu : Repository > Add or Create Select the folder you created 
+
+#### Your first commit 
+Your first commit will be a README file. 
+A README is a text file that introduces and explains a project. It contains information that is commonly required to understand what the project is about. 
+It should explain how to install, use or contribute to your project. 
+
+It should be the first file you create on a project as it will give you the habit of documenting your projects. README are usually written in a format call [markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) that allows you to easily write formatted text with a text editor. 
+
+Today, we will use it to mark what we have to do for this activity. 
+
+```markdown 
+# My page
+This will be my home page
+
+## ToDo list
+- [ ] README
+  - [ ] Create your first commit with this Readme
+  - [ ] Amend the previous commit to check the first and second box.
+- [ ] First Commits : Index.html
+  - [ ] Create a bare index.html (just the basic structure with no content)
+  - [ ] Add and commit some elements about you (Your name, a short bio)
+  - [ ] Add and commit some more elements about you (Your name, a short bio)
+- [ ] First Branch : Style
+  - [ ] Create a branch name style and check it out
+  - [ ] Create an empty style.css file and commit it.
+  - [ ] Add some style to your page and commit them
+- [ ] First fast-forward Merge
+  - [ ] Go back to the main Branch
+  - [ ] Merge Style into main ( fast-forward )
+  - [ ] include the css into your html
+  - [ ] Commit the new index.html
+- [ ] First Merge-Commit
+  - [ ] checkout the branch style
+  - [ ] Add some more style and commit
+  - [ ] checkout the branch main
+  - [ ] Merge the change from style
+```
+
+### Linear History 
+#### Create an empty webpage
+- Create an empty file called index.html
+- Stage the newly created file `index.html`
+- Commit the staged modification, give this commit a meaningful comment 
+
+#### Create the webpage 
+- Add a basic HTML skeleton 
+```html
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title> </title>
+  </head>
+  <body>
+    
+  </body>
+</html>
+```
+- Stage and commit this modification 
+
+```mermaid
+flowchart BT
+   Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
+   A --> B(c0f3ee<br>Skeleton<br>Added some basic html structure to the html document)
+```
+#### Linear History : Add some content and commit regularly 
+- Add some content about you ( Personal Info, Formation, Experience, )
+- Stage 
+- Commit 
+- Repeat until you have something similar to:
+
+![](https://mermaid.ink/img/pako:eNo1kNtqAjEQhl9lyNUKWiql0i4ieFjBQkGwl3szJrMamoMkE6qI795str2b-f4Dk9yF9IpELTrjf-QZA8Pqq3UAsHOaq9dZh7Pp_BgW_arRgPTWah7BZLKAZfU2fcdj0Rt74Rvs8UT99pEiAzqgQrVTdH06szWjUr0s6VUln7sXKv7DNxli7_p5qRQpiN4SHDFqCX0QIockOQUC9sBnGqjyMllyPPSuSu-62lOI3uVjd67zg7Qu0qba-mCRtXcD3hTcVM31QkGTkzTwpvBt9amjJGPQ-RRHYiws5bhW-b_uva8V-RJLrajzqKjDZLgVrXtka7ooZGqUZh9E3aGJNBaY2B9uToo6P4f-TRuNp4D2z_X4BUD9g8o)
+
+```mermaid
+flowchart BT
+   Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
+   A --> B(c0f3ee<br>Skeleton<br>Added some basic html structure to the html document)
+   B --> C(Personal Info)
+   C --> D(Formation)
+   D --> E(Experience)
+   E --> F(Miscellanous)
+```
+
+Things to try : 
+- modify a commit message : Come back to your commits and add more information to your commits message 
+- amend a commit : Check your last commit and 
+### Unlinear History 
+#### Branches 
+[![](https://mermaid.ink/img/pako:eNpdkm9r2zAQxr_KoVFwRzJWxsrmrYEkdpqOFcqyl94LWTrFYvoTpDNtKf3ulWWNwPTGuud393Cn8wsTXiKrmTL-UQw8EPz81TlIJ479MfDTAMJbqynOqtQBBWnvYPMbZunOaao-Xyt-ffW9D6sp1NyUsktYLlewrr5cfeV95q090TM88CNO0Y8xEnAHmFXtJD59GMiay9l7ncs3lfioPmEuOPxFg-TddF9LiRKitwg9j1rAVAmRwihoDAjkgQacVenFaNFRMd5k4231gCF6l9q9c8oXts2sqXY-WD7NWvQm623VPp0waHQCC2gz2FX3Ogo0hjs_xoIuLmCX6W01D749HM7oNqN9tcndnxE6-d8S-sCdGLBsYTqWR8Kwus-f93_g5ia1cMbJXcS4Sp4z2meUjTsnDI-xOMC-XTffitagyjEo72j5iPo4UN17IzEslDamfqek6hxbMIvpcbRMv87L5Nyx9NIWO1anq0TFR0Md69xrSh1PkhO2UpMPrFbcRFwwPpI_PDvB6rQu_JfUaJ7mtSXr9Q249tNO)](https://mermaid.live/edit#pako:eNpdkm9r2zAQxr_KoVFwRzJWxsrmrYEkdpqOFcqyl94LWTrFYvoTpDNtKf3ulWWNwPTGuud393Cn8wsTXiKrmTL-UQw8EPz81TlIJ479MfDTAMJbqynOqtQBBWnvYPMbZunOaao-Xyt-ffW9D6sp1NyUsktYLlewrr5cfeV95q090TM88CNO0Y8xEnAHmFXtJD59GMiay9l7ncs3lfioPmEuOPxFg-TddF9LiRKitwg9j1rAVAmRwihoDAjkgQacVenFaNFRMd5k4231gCF6l9q9c8oXts2sqXY-WD7NWvQm623VPp0waHQCC2gz2FX3Ogo0hjs_xoIuLmCX6W01D749HM7oNqN9tcndnxE6-d8S-sCdGLBsYTqWR8Kwus-f93_g5ia1cMbJXcS4Sp4z2meUjTsnDI-xOMC-XTffitagyjEo72j5iPo4UN17IzEslDamfqek6hxbMIvpcbRMv87L5Nyx9NIWO1anq0TFR0Md69xrSh1PkhO2UpMPrFbcRFwwPpI_PDvB6rQu_JfUaJ7mtSXr9Q249tNO)
+*Commit graph with the main branch, the star indicate the HEAD*
+- Create a branch named CSS 
+- Checkout that branch
+[![](https://mermaid.ink/img/pako:eNpdkm9r2zAQxr_KoVFwRzJWxsrqrYEkdtqOFcqyl94LWTrFYvoTpDNtKf3uk2WVjOmNdc_v7uFO5xcmvERWM2X8oxh4IPjxs3OQThz7Q-DHAYS3VlOcVakDCtLeweYXzNKd01R9vlT88uJbH1ZTqLkpZeewXK5gXX25uOJ95q090jM88ANO0fcxEnAHmFXtJD59GMia89l7ncs3lfioPmEu2P9Bg-TddF9LiRKitwg9j1rAVAmRwihoDAjkgQacVenFaNFRMd5k4231gCF6l9q9c8oXts2sqXY-WD7NWvQm623VPh0xaHQCC2gz2FX3Ogo0hjs_xoLOzmCX6U01D77d70_oJqPbapO7PyF08r8l9IE7MWDZwnQsj4RhdZ8_73_D9XVq4YRFjKtk-K-eXTsnDI9x4nDbrpuvRWhQ5RiUd7R8RH0YqO69kRgWShtTv1NSdY4tmMX0LFqmn-Zlsu1YemOLHavTVaLio6GOde41pY5HyQlbqckHVituIi4YH8nvn51gdVoUviU1mqdJbcl6_QsaMNGf)](https://mermaid.live/edit#pako:eNpdkm9r2zAQxr_KoVFwRzJWxsrqrYEkdtqOFcqyl94LWTrFYvoTpDNtKf3uk2WVjOmNdc_v7uFO5xcmvERWM2X8oxh4IPjxs3OQThz7Q-DHAYS3VlOcVakDCtLeweYXzNKd01R9vlT88uJbH1ZTqLkpZeewXK5gXX25uOJ95q090jM88ANO0fcxEnAHmFXtJD59GMia89l7ncs3lfioPmEu2P9Bg-TddF9LiRKitwg9j1rAVAmRwihoDAjkgQacVenFaNFRMd5k4231gCF6l9q9c8oXts2sqXY-WD7NWvQm623VPh0xaHQCC2gz2FX3Ogo0hjs_xoLOzmCX6U01D77d70_oJqPbapO7PyF08r8l9IE7MWDZwnQsj4RhdZ8_73_D9XVq4YRFjKtk-K-eXTsnDI9x4nDbrpuvRWhQ5RiUd7R8RH0YqO69kRgWShtTv1NSdY4tmMX0LFqmn-Zlsu1YemOLHavTVaLio6GOde41pY5HyQlbqckHVituIi4YH8nvn51gdVoUviU1mqdJbcl6_QsaMNGf)
+*Commit graph with two branches main and css pointing the same commit*
+- Add a CSS file and commit
+- Add some CSS and commit
+[![](https://mermaid.ink/img/pako:eNpdkm9r2zAQxr_Kob1xR1JWxsrqtYEkdpqOFsqyl94LWTrFYvoTpDNtKf3ulWWNwvTGut9z91h30isTXiKrmTL-SQw8ENz_6hykFcf-GPhpAOGt1RRnKnVAQdo72PyGGd05TdW3S8UvL677sJpCzU0pO4PlcgXr6vvFFe-z3toTvcAjP-IU_RwjAXeAmWon8fl8IGvOZu91Lt9U4ov6irng8BcNknfTfi0lSojeIvQ8agFTJUQKo6AxIJAHGnCm0ovRoqNivMnG2-oRQ_QuHffOKV-0bdaaaueD5VOvhTeZt1X7fMKg0QksQpuFXfWgo0BjuPNjLNIuS7fV3PX2cCj8NvN9tcnn_uDo5H_j7wN3YsAy_2lZHgnD6iF_Pv-Bm5v08w9ZxLhKhjPfZ55dOycMj3HSYd-umx8FNKhyDMo7Wj6hPg5U995IDAuljak_Kak6xxbMYhqIlum5vE62HUvTtdixOm0lKj4a6ljn3lLqeJKcsJWafGC14ibigvGR_OHFCVanK8J_SY3mqVNbst7eAXSC0M0)](https://mermaid.live/edit#pako:eNpdkm9r2zAQxr_Kob1xR1JWxsrqtYEkdpqOFsqyl94LWTrFYvoTpDNtKf3ulWWNwvTGut9z91h30isTXiKrmTL-SQw8ENz_6hykFcf-GPhpAOGt1RRnKnVAQdo72PyGGd05TdW3S8UvL677sJpCzU0pO4PlcgXr6vvFFe-z3toTvcAjP-IU_RwjAXeAmWon8fl8IGvOZu91Lt9U4ov6irng8BcNknfTfi0lSojeIvQ8agFTJUQKo6AxIJAHGnCm0ovRoqNivMnG2-oRQ_QuHffOKV-0bdaaaueD5VOvhTeZt1X7fMKg0QksQpuFXfWgo0BjuPNjLNIuS7fV3PX2cCj8NvN9tcnn_uDo5H_j7wN3YsAy_2lZHgnD6iF_Pv-Bm5v08w9ZxLhKhjPfZ55dOycMj3HSYd-umx8FNKhyDMo7Wj6hPg5U995IDAuljak_Kak6xxbMYhqIlum5vE62HUvTtdixOm0lKj4a6ljn3lLqeJKcsJWafGC14ibigvGR_OHFCVanK8J_SY3mqVNbst7eAXSC0M0)
+*CSS branch is two commits in advance*
+- Checkout the main/master branch
+- Merge the modification from css into master 
+[![](https://mermaid.ink/img/pako:eNpdkttq3DAQhl9lUG-cslsaSkPrJAu7a28ONBC6uXQuZGm0FtVhkcYkIeTdK8sqCdWNNN8_86MZ6ZUJL5HVTBn_JAYeCH797hykFcf-EPhxAOGt1RRnKnVAQdo72DzAjG6cpur7meJnpxd9WE2h5qaUncByuYJ19eP0J--z3tojvcA9P-AU3Y6RgDvATLWT-PxlIGtOZu91Lt9U4qv6hrlg_wcNknfTeS0lSojeIvQ8agFTJUQKo6AxIJAHGnCm0ovRoqNivMnG2-oeQ_QuXffGKV-0bdaaaueD5VOvhTeZt1X7fMSg0QksQpuFXXWno0BjuPNjLNIuS1fV3PV2vy_8KvPrapPv_c7Ryf_G3wfuxIBl_tOyPBKG1V3ePj_C5WVyepdFjKtk-JFn184Jw2Ms5XDdrpvzwhpUOQblHS2fUB8GqntvJIaF0sbUn5RUnWMLZjHNRMv0Y14n546lAVvsWJ2OEhUfDXWsc28pdTxKTthKTT6wWnETccH4SH7_4gSr0yvhv6RG89SsLVlvfwEOstIS)](https://mermaid.live/edit#pako:eNpdkttq3DAQhl9lUG-cslsaSkPrJAu7a28ONBC6uXQuZGm0FtVhkcYkIeTdK8sqCdWNNN8_86MZ6ZUJL5HVTBn_JAYeCH797hykFcf-EPhxAOGt1RRnKnVAQdo72DzAjG6cpur7meJnpxd9WE2h5qaUncByuYJ19eP0J--z3tojvcA9P-AU3Y6RgDvATLWT-PxlIGtOZu91Lt9U4qv6hrlg_wcNknfTeS0lSojeIvQ8agFTJUQKo6AxIJAHGnCm0ovRoqNivMnG2-oeQ_QuXffGKV-0bdaaaueD5VOvhTeZt1X7fMSg0QksQpuFXXWno0BjuPNjLNIuS1fV3PV2vy_8KvPrapPv_c7Ryf_G3wfuxIBl_tOyPBKG1V3ePj_C5WVyepdFjKtk-JFn184Jw2Ms5XDdrpvzwhpUOQblHS2fUB8GqntvJIaF0sbUn5RUnWMLZjHNRMv0Y14n546lAVvsWJ2OEhUfDXWsc28pdTxKTthKTT6wWnETccH4SH7_4gSr0yvhv6RG89SsLVlvfwEOstIS)
+*Css was ahead from master it should result in a fastfoward*
+
+
+
+
+
+### Working with a Remote
+For now, you only have a local project.
+This step will explain how to `push` your project to a remote repository on GitHub.
+
+#### Create an empty repository
+1. Go to github.com
+2. Create a new **public** repository named _username_.github.io, where _username_ is your username
+  - Example: my username is dhmmasson, my repository is dhmmasson.github.io
+  - The repository should be public 
+  - the repository should be **empty** (do not initialize this repository)
+3. Copy the resulting url : 
+  - For the username dhmmasson, the url looks like that : https://github.com/dhmmasson/dhmmasson.github.io.git
+
+
+#### Git Push
+*I usually clone the empty repository so that after I can simply push without getting into the settings anymore. Not sure how to link a local repo with a remote origin in smartgit. I will try in the afternoon if this section is still empty*
+1. Open 
+#### Readme
+ If you have correctly created your README.md file at the top of your repository, GitHub will display it when you open your repository on github.com. 
+
+#### Cloning 
+1. Commit and push all your change. 
+2. **Delete your local repository**
+3. Clone the project back from github
+
+
