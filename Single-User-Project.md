@@ -26,7 +26,7 @@ If you are already using a specific git client, you can continue using this one.
     - *Email address* Use the email address of your [github account]. Prefer your estia address or the private address provided by github as it will help keep track of your production when submitting the Projet Génie Info. 
  6. **ssh client:**  Use smartGit as SSH client
  7. 
-  
+![Video explaining how to install smartgit](https://github.com/Estia-1a/VersionControl-101/blob/main/ressources/TutoSmartGit.gif)
 
 ## First Project - your GitHub page 
 Your first project will be to create you personal page on GitHub. We invite you to create your public profile, you are free to select the content and the design your page as you wish. However, this page will be public, and you are producing it in the context of a class. **Stay classy**
