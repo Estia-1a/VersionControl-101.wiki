@@ -147,8 +147,11 @@ flowchart BT
 
 - Create a branch named CSS 
 - Checkout that branch
+[![](https://mermaid.ink/img/pako:eNpdkdtKAzEQhl9lyNUKrVhE0aKFHragKIjt5Xoxm8x2g5ukJBOsiO9uNl3xkJtkvn9mMvnzIaRTJKai6dybbNEzPDxXFtIKsd553LcgnTGaw5Eq7UmydhYWWziiO6u5uLhs8HJyU_tZH2rshrITGI9nMC-uJtdYZ700e36HJ9xRH93HwIAWKFNtFR1OWzbdybH3PJcvCnnWnFMu2LxSR-xsf54rRQqCMwQ1Bi2hr4TAPkqOnoAdcEtHqpyMhiwPjRe58bJ4Ih-cTePe2cYN2jJrq2LtvMH-rQNfZV4W5WFPXpOVNAhlFtbFow6Sug6ti2GQyKp_dtYerWxp8POvp9sF_GCDgcnPHvP2Are36YofVYYwW242v3m6S4yEoTS1VulPP3paiWSBoUpM01FRg7HjSlT2M6XGvUKmUml2Xkwb7AKNBEZ2m3crxTT5SN9JK41pfDNkfX4BkpCz9A)](Commit graph with two branches)
 - Add a CSS file and commit
 - Add some CSS and commit
+
+
 %%
 ```mermaid
 flowchart BT
@@ -161,31 +164,7 @@ flowchart BT
    master>Master] ==> F
 ```
 %%
-```mermaid
-flowchart BT
 
-subgraph commits
-
-direction bt
-
-Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
-
-A --> B(c0f3ee<br>Skeleton<br>Added some basic html structure to the html document)
-
-B --> C(Personal Info)
-
-C --> D(Formation)
-
-D --> E(Experience)
-
-E --> F(Miscellanous)
-
-end
-
-master>Master] ==> F
-
-css>CSS] ==> F
-```
 - Checkout the main/master branch
 
 
