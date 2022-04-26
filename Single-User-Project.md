@@ -100,7 +100,13 @@ This will be my home page
 </html>
 ```
 - Stage and commit this modification 
-#### Add some conten
+#### Add some content
+- Add some content about you 
+- Stage C
+
+#### 
+
+
 ### Create an Empty project on Github
 #### Git Push
 
