@@ -2,7 +2,7 @@
 ## Setup
 
 ### GitHub account creation 
-*Note*: If you already have a personal GitHub account you can use it, you can link it with your Estia address to get the [benefits](https://education.github.com/pack#offers) of being a students 
+*Note*: If you already have a personal GitHub account you can use it, you can link it with your Estia address to get the [benefits](https://education.github.com/pack#offers) of being a student 
 1. Go to [github.com](https://github.com/signup) and create an account using your **estia email address** 
 2. You can select student
 
