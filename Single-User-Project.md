@@ -85,6 +85,12 @@ This will be my home page
  - [ ] 4. Remote Repository
 ```
 
+### Local Repository
+- Stage the README file
+- Commit it with meaningful comment
+- Modify your README File to check first and second box
+- Stage and commit it
+
 ### Linear History 
 You will learn to make change and commit them regularly. Commits will follow one another in a linear 
 #### Create an empty webpage
