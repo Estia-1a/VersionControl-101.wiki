@@ -94,7 +94,7 @@ Create the file Readme with .md extension.
 - Stage and commit it
 
 ### Linear History 
-You will learn to make change and commit them regularly. Commits will follow one another in a linear 
+You will learn to make change and commit them regularly. Commits will follow one another in a linear way.
 #### Create an empty webpage
 - Create an empty file called index.html
 - Stage the newly created file `index.html`
