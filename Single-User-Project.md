@@ -122,7 +122,7 @@ flowchart BT
    A --> B(c0f3ee<br>Skeleton<br>Added some basic html structure to the html document)
 ```
 #### Linear History : Add some content and commit regularly 
-- Add some content about you ( Personal Info, Formation, Experience, )
+- Add some content about you (Personal Info like name, age, class, and a photo if you want - Formation - Professional Experience - Other things about you like your hobbies for example)
 - Stage 
 - Commit 
 - Repeat until you have something similar to:
