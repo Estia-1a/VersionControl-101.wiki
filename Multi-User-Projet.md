@@ -19,8 +19,26 @@ Basically, you should obtain one or more webpages (with only one style sheet) wi
 **Advice**: You can start by listing all commands you know (or heard of) and create an issue per command in your remote repository (`issue` tab on GitHub).
 You can then assign issues to specific members, close issues that are done, etc. It can be useful for team members to track the progress of what has been done and what remains to be done.
 
-
-
+**ELODIE EDIT**
+During this activity, you will learn how to work collaboratively with Git. You will have to deal with git conflicts, but remember: conflicts are OK with git.
+1. One group member create the repository with a HTML file with a basic skeleton (see below), and an empty stylesheet file (.css), commit it, and push it.
+```html
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title> </title>
+  </head>
+  <body>
+    
+  </body>
+</html>
+```
+2. All the other group members clone this repository.
+3. All group members remember class content and list git commands : you may create git issues for each of them and assign them to group members.
+4. All group members work on their assign git commands: don't forget to commit regurlarly ! If a commit resolve an issue (i.e. you finished all tasks for a git command), include the issue number in commit message (ex. "resolve #12" where 12 is the number of the resolved issue) the associated issue is automatically closed when changes are pushed. Don't forget to style the git command page you are working on with the stylesheet file!
+5. When a group member is satisfied with the work done and want to share with the other ones, they push their changes. During this step, you may have to manage conflicts. Check difference (diff) with master and merge. Check your course or call the teacher if there are any problems.
+6. When there are no more issue, congrats ! Activity 2 is finished. 
 
 ## Evaluation
 
