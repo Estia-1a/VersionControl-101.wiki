@@ -26,7 +26,9 @@ If you are already using a specific git client, you can continue using this one.
     - *User Name* will be used to sign your commits: Type your name or alias. Remember that this is what teachers will see when you commit. (And the rest of the world  on public project). 
     - *Email address* Use the email address of your [github account]. Prefer your estia address or the private address provided by github as it will help keep track of your production when submitting the Projet Génie Info. 
  6. **ssh client:**  Use smartGit as SSH client
- 7. 
+ 7. **Style:** Commits (Log History)
+ 8. **Privacy:** Choose what you want to send. 
+ 9. **What do you want to do** : Go to the next item in this activity : First Project 
 [![Video explaining how to install smartgit](https://github.com/Estia-1a/VersionControl-101/blob/main/ressources/TutoSmartGit.gif)](https://github.com/Estia-1a/VersionControl-101/raw/main/ressources/tutoSmartGit.m4v)
 
 ## First Project - your GitHub page 
