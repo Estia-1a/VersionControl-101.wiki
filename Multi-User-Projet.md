@@ -35,6 +35,7 @@ During this activity, you will learn how to work collaboratively with Git. You w
 </html>
 ```
 2. All the other group members clone this repository.
+![](https://github.com/Estia-1a/VersionControl-101/blob/main/ressources/clone_img.png)
 3. All group members remember class content and list git commands : you may create git issues for each of them and assign them to group members.
 4. All group members work on their assign git commands: don't forget to commit regurlarly ! If a commit resolve an issue (i.e. you finished all tasks for a git command), include the issue number in commit message (ex. "resolve #12" where 12 is the number of the resolved issue) the associated issue is automatically closed when changes are pushed. Don't forget to style the git command page you are working on with the stylesheet file!
 5. When a group member is satisfied with the work done and want to share with the other ones, they push their changes. During this step, you may have to manage conflicts. Check difference (diff) with master and merge. Check your course or call the teacher if there are any problems.
