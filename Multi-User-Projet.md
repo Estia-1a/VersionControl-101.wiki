@@ -1,7 +1,7 @@
 # Version Control System - Activity 2 
 ## Context 
 
-In june starts the "Projet Genie Informatique" in which you will have to manage a computer science project as team using git and github.For that project to work you will need to organize your team efforts, collaborate and so on. 
+In june starts the "Projet Genie Informatique" in which you will have to manage a computer science project as team using git and github. For that project to work you will need to organize your team efforts, collaborate and so on. 
 
 Create guide that answer the following question How can git and github help you manage a group assignement ? 
 
@@ -13,7 +13,7 @@ Rules :
 ## Pedagogical Objectives
 
 - Learn by doing : Explore concepts and tools provided to you and try to use them in this project. 
-- Team based Project : Create and manage a small project as a team, use tools provided by github to help you
+- Team based Project : Create and manage a small project as a team, use tools provided by github to help you.
 - Learn about advanced concepts in git and github that help you manage your project. 
 
 ## Advice for this assignment
@@ -42,11 +42,11 @@ End of Day 1| --
 30min| Group Activity : Final Debriefing
 End of Day 2| --
 
-## What Should you find a on Page 
+## What Should you find on a Page 
 
-* the name of the concept
-* a brief explanation with your own words
-* a tutorial on when and how to do it (or your own git client)
+* The name of the concept
+* A brief explanation with your own words
+* A tutorial on when and how to do it (or your own git client)
 * A figure explaining what is happening (e.g., a graph, branch visualization, etc)
 
 You can have one main page and then one page per command/concept, or one page per categories of commands (e.g., branches, repositories, etc), complexity (basic /advanced concepts), or even one page with everything alphabetically ordered and a main menu. 
