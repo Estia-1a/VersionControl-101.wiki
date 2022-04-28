@@ -116,7 +116,7 @@ You will learn to make change and commit them regularly. Commits will follow one
   </body>
 </html>
 ```
-- Stage and commit this modification 
+- Stage and commit this last modification 
 
 [![](https://mermaid.ink/img/pako:eNo1j81qw0AMhF9F6GRDUhpCQ2tCwCE5tKdCetyLvCvHS_cnrLW0IeTdu3bbm2b0jQbdUEfD2GDv4pceKAnsP1QAgNdgpXra9LRZbbu0m6QlBzp6b6WG5XIHbfW8eqFu3h_9Ra7wTmee1FseBSgAz64Nhr8fBvGunk-3c3pf6cd-zTN_-mTHEsM0t8awgTF6ho5Gq2EKwigpa8mJQSLIwL-uiTp7DlLjAj0nT9aUX25Ti8JCeVbYlNFwT9mJQhXuBc0XQ8JHYyUmbHpyIy-QssTTNWhsShX_QwdL50T-j7r_AMqAZsg)](https://mermaid.live/edit#pako:eNo1j81qw0AMhF9F6GRDUhpCQ2tCwCE5tKdCetyLvCvHS_cnrLW0IeTdu3bbm2b0jQbdUEfD2GDv4pceKAnsP1QAgNdgpXra9LRZbbu0m6QlBzp6b6WG5XIHbfW8eqFu3h_9Ra7wTmee1FseBSgAz64Nhr8fBvGunk-3c3pf6cd-zTN_-mTHEsM0t8awgTF6ho5Gq2EKwigpa8mJQSLIwL-uiTp7DlLjAj0nT9aUX25Ti8JCeVbYlNFwT9mJQhXuBc0XQ8JHYyUmbHpyIy-QssTTNWhsShX_QwdL50T-j7r_AMqAZsg)
 #### Linear History : Add some content and commit regularly 
