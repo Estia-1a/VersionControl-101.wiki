@@ -118,28 +118,14 @@ You will learn to make change and commit them regularly. Commits will follow one
 ```
 - Stage and commit this modification 
 
-```mermaid
-flowchart BT
-   Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
-   A --> B(c0f3ee<br>Skeleton<br>Added some basic html structure to the html document)
-```
+[![](https://mermaid.ink/img/pako:eNo1j81qw0AMhF9F6GRDUhpCQ2tCwCE5tKdCetyLvCvHS_cnrLW0IeTdu3bbm2b0jQbdUEfD2GDv4pceKAnsP1QAgNdgpXra9LRZbbu0m6QlBzp6b6WG5XIHbfW8eqFu3h_9Ra7wTmee1FseBSgAz64Nhr8fBvGunk-3c3pf6cd-zTN_-mTHEsM0t8awgTF6ho5Gq2EKwigpa8mJQSLIwL-uiTp7DlLjAj0nT9aUX25Ti8JCeVbYlNFwT9mJQhXuBc0XQ8JHYyUmbHpyIy-QssTTNWhsShX_QwdL50T-j7r_AMqAZsg)](https://mermaid.live/edit#pako:eNo1j81qw0AMhF9F6GRDUhpCQ2tCwCE5tKdCetyLvCvHS_cnrLW0IeTdu3bbm2b0jQbdUEfD2GDv4pceKAnsP1QAgNdgpXra9LRZbbu0m6QlBzp6b6WG5XIHbfW8eqFu3h_9Ra7wTmee1FseBSgAz64Nhr8fBvGunk-3c3pf6cd-zTN_-mTHEsM0t8awgTF6ho5Gq2EKwigpa8mJQSLIwL-uiTp7DlLjAj0nT9aUX25Ti8JCeVbYlNFwT9mJQhXuBc0XQ8JHYyUmbHpyIy-QssTTNWhsShX_QwdL50T-j7r_AMqAZsg)
 #### Linear History : Add some content and commit regularly 
 - Add some content about you (Personal Info like name, age, class, and a photo if you want - Formation - Professional Experience - Other things about you like your hobbies for example)
 - Stage 
 - Commit 
 - Repeat until you have something similar to:
 
-![](https://mermaid.ink/img/pako:eNo1kNtqAjEQhl9lyNUKWiql0i4ieFjBQkGwl3szJrMamoMkE6qI795str2b-f4Dk9yF9IpELTrjf-QZA8Pqq3UAsHOaq9dZh7Pp_BgW_arRgPTWah7BZLKAZfU2fcdj0Rt74Rvs8UT99pEiAzqgQrVTdH06szWjUr0s6VUln7sXKv7DNxli7_p5qRQpiN4SHDFqCX0QIockOQUC9sBnGqjyMllyPPSuSu-62lOI3uVjd67zg7Qu0qba-mCRtXcD3hTcVM31QkGTkzTwpvBt9amjJGPQ-RRHYiws5bhW-b_uva8V-RJLrajzqKjDZLgVrXtka7ooZGqUZh9E3aGJNBaY2B9uToo6P4f-TRuNp4D2z_X4BUD9g8o)
-
-```mermaid
-flowchart BT
-   Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
-   A --> B(c0f3ee<br>Skeleton<br>Added some basic html structure to the html document)
-   B --> C(Personal Info)
-   C --> D(Formation)
-   D --> E(Experience)
-   E --> F(Miscellanous)
-```
+[![](https://mermaid.ink/img/pako:eNo1kFtrAjEQhf_KkKcVtFRKpV1E8LKChYJgH_dlTGY1NBdJJlQR_3uz2fZt5jtnDjNzF9IrErXojP-RZwwMq6_WAcDOaa5eZx3OpvNjWPStRgPSW6t5BJPJApbV2_Qdj0Vv7IVvsMcT9d1HigzogArVTtH16czWjEr0skyvKvncvVDxH77JEHvX10ulSEH0luCIUUvoByFySJJTIGAPfKaBKi-TJcdD7qrkrqs9hehdXnbnOj9I6yJtqq0PFll7N-BNwU3VXC8UNDlJA28K31afOkoyBp1PMStiLCzlAK3yx-69sxV5F0utqHOpqMNkuBWte2RruihkapRmH0TdoYk0FpjYH25OijofRP-mjcZTQPvnevwCVDqElA)](https://mermaid.live/edit#pako:eNo1kFtrAjEQhf_KkKcVtFRKpV1E8LKChYJgH_dlTGY1NBdJJlQR_3uz2fZt5jtnDjNzF9IrErXojP-RZwwMq6_WAcDOaa5eZx3OpvNjWPStRgPSW6t5BJPJApbV2_Qdj0Vv7IVvsMcT9d1HigzogArVTtH16czWjEr0skyvKvncvVDxH77JEHvX10ulSEH0luCIUUvoByFySJJTIGAPfKaBKi-TJcdD7qrkrqs9hehdXnbnOj9I6yJtqq0PFll7N-BNwU3VXC8UNDlJA28K31afOkoyBp1PMStiLCzlAK3yx-69sxV5F0utqHOpqMNkuBWte2RruihkapRmH0TdoYk0FpjYH25OijofRP-mjcZTQPvnevwCVDqElA)
 
 ### Unlinear History 
 #### Branch and fast foward
