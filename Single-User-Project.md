@@ -192,8 +192,18 @@ This step will explain how to `push` your project to a remote repository on GitH
 1. Go back to smartgit, in your local repository.
 2. In the menu Remote > Add 
 
+#### Git Token
+GitHub prevents you from using a simple login/password workflow. You need to create a specific `access token`
+1. On GitHub, go to settings (by clicking on your profile picture)
+2. Go to `developer settings` (left menu, very bottom)
+3. Click on `personal access token`
+4. Click on generate a token (with a meaningful name). **Warning**: Make sure to check all permission(s) you want to grant!
+5. Copy your token as you will need it during the next step. Careful, once you leave the page, the token won't be visible anymore. (But don't worry, you can perform these few steps again if necessary). 
+
 #### Cloning 
 1. Commit and push all your change. 
+  - If SmartGit asks for the login/password, use your access token (previous step) instead of your password.
+  - Click `save credentials` to make sure you do not have to worry about it anymore!
 2. **Delete your local repository**
 3. Clone the project back from github
 
