@@ -201,9 +201,9 @@ GitHub prevents you from using a simple login/password workflow. You need to cre
 5. Copy your token as you will need it during the next step. Careful, once you leave the page, the token won't be visible anymore. (But don't worry, you can perform these few steps again if necessary). 
 
 #### Cloning 
-1. Commit and push all your change. 
-  - If SmartGit asks for the login/password, use your access token (previous step) instead of your password.
-  - Click `save credentials` to make sure you do not have to worry about it anymore!
+1. Commit and push all your change.  
+    - If SmartGit asks for the login/password, use your access token (previous step) instead of your password.  
+    - Click `save credentials` to make sure you do not have to worry about it anymore!  
 2. **Delete your local repository**
 3. Clone the project back from github
 
