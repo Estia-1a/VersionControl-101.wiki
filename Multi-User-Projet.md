@@ -55,7 +55,7 @@ You can have one main page and then one page per command/concept, or one page pe
 1. Follow the link on moodle to create your team (find your name, create a new team or join an existing team)
 2. All the group members clone the repository created for your team.
 ![](https://github.com/Estia-1a/VersionControl-101/blob/main/ressources/clone_img.png)
-3. One group member create the repository with a HTML file with a basic skeleton (see below), and an empty stylesheet file (.css), commit it, and push it.
+3. One group member adds a HTML file with a basic skeleton (see below), and an empty stylesheet file (.css) to the repository, commit them, and push them.
 ```html
 <!DOCTYPE html>
 <html lang="fr" dir="ltr">
