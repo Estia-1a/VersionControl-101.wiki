@@ -116,13 +116,9 @@ You will learn to make change and commit them regularly. Commits will follow one
   </body>
 </html>
 ```
-- Stage and commit this modification 
+- Stage and commit this last modification 
 
-```mermaid
-flowchart BT
-   Init(56fa61<br>Initial commit) --> A(819ab1<br>Empty Page<br>Just an empty index.html)
-   A --> B(c0f3ee<br>Skeleton<br>Added some basic html structure to the html document)
-```
+
 #### Linear History : Add some content and commit regularly 
 - Add some content about you (Personal Info like name, age, class, and a photo if you want - Formation - Professional Experience - Other things about you like your hobbies for example)
 - Stage 
