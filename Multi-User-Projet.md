@@ -69,5 +69,6 @@ You can have one main page and then one page per command/concept, or one page pe
   </body>
 </html>
 ```
-4. All group members work on their assigned tasks: don't forget to commit regularly !
-5. When a group member is satisfied with the work done and want to share with the other ones, they push their changes. During this step, you may have to manage conflicts. Check difference (diff) with master and merge. Check your course or call the teacher if there are any problems.
+4. All the other group members pull to have the HTML and stylesheet files locally. 
+5. All group members work on their assigned tasks: don't forget to commit regularly !
+6. When a group member is satisfied with the work done and want to share with the other ones, they push their changes. During this step, you may have to manage conflicts. Check difference (diff) with master and merge. Check your course or call the teacher if there are any problems.
