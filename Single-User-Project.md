@@ -18,6 +18,9 @@ This email address will be used to sign your commits, if you use it on public re
 If you are already using a specific git client, you can continue using this one. Otherwise, we invite you to use Smartgit. 
 
 #### Instructions
+
+If Smartgit is not installed start at step 1, otherwise launch smartgit and start at step 4. 
+
 1. **Download:** the [portable bundle](https://www.syntevo.com/downloads/smartgit/smartgit-portable-21_2_2.7z)
 2. **Unpack:**   unzip the downloaded 7z file into an arbitrary directory of your choice (depending on the available space on your computer, you may prefer `C:/programs/`)
  3. **Start**: Once unzipped : launch `smartgit.exe` in the `bin`  folder 
@@ -34,7 +37,7 @@ If you are already using a specific git client, you can continue using this one.
 ## First Project - your GitHub page 
 Your first project will be to create your personal page on GitHub. We invite you to create your public profile, you are free to select the content and the design your page as you wish. However, this page will be public, and you are producing it in the context of a class. **Stay classy**
 
-> The aim of the project is to try hands on the concepts seen in class: 
+> The aim of the project is to try hands-on the concepts seen in class: 
     - Staging modifications
     - Creating Commits
     - Creating Branches
@@ -53,7 +56,7 @@ Your first commit will be a README file.
 A README is a text file that introduces and explains a project. It contains information that is commonly required to understand what the project is about. 
 It should explain how to install, use or contribute to your project. 
 
-It should be the first file you create on a project as it will give you the habit of documenting your projects. README are usually written in a format call [markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) that allows you to easily write formatted text with a text editor. 
+It should be the first file you create on a project as it will give you the habit of documenting your projects. READMEs are usually written in a format called [markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) that allows you to easily write formatted text with a text editor. 
 
 Today, we will use it to mark what we have to do for this activity. 
 
@@ -70,7 +73,7 @@ This will be my home page
   - [ ] 2.1.1) Create a bare index.html (just the basic structure with no content)
   - [ ] 2.1.2) Add and commit some elements about you (Your name, a short bio)
   - [ ] 2.1.3) Add and commit some more elements about you (Formation, Experience ... )
-- [ ] 3. Unlinear History 
+- [ ] 3. Nonlinear History 
   - [ ] 3.1) First Branch: Style
     - [ ] 3.1.1) Create a branch name style and check it out
     - [ ] 3.1.2) Create an empty style.css file and commit it
@@ -78,7 +81,7 @@ This will be my home page
   - [ ] 3.2) First fast-forward Merge
     - [ ] 3.2.1) Go back to the main Branch
     - [ ] 3.2.2) Merge Style into main ( fast-forward )
-    - [ ] 3.2.3) Include the css into your html
+    - [ ] 3.2.3) Include the CSS into your HTML
     - [ ] 3.2.4) Commit the new index.html
   - [ ] 3.3. First Merge-Commit
     - [ ] 3.3.1) checkout the branch style
@@ -91,16 +94,18 @@ Create the file Readme with .md extension.
 
 ### Local Repository
 - Stage the Readme.md file
-- Commit it with meaningful comment
-- Modify your Readme file to check first and second box
-- Stage and commit it
+- Commit it with a meaningful comment, e.g. ( *docs: Add a readme* ) 
+- Modify your Readme file to check the first and second boxes (add an x between the [])
+- Stage the file 
+- Amend the last Commit (check the checkbox *amend last commit* to add these modifications to the last commit) 
 
 ### Linear History 
-You will learn to make change and commit them regularly. Commits will follow one another in a linear way.
+You will learn to make changes and commit them regularly. Commits will follow one another in a linear way.
+
 #### Create an empty webpage
 - Create an empty file called index.html
 - Stage the newly created file `index.html`
-- Commit the staged modification, give this commit a meaningful comment 
+- Commit the staged modification, give this commit a meaningful comment ( e.g. *feat: Add and index.html* ) 
 
 #### Create the webpage 
 - Add a basic HTML skeleton 
@@ -119,29 +124,28 @@ You will learn to make change and commit them regularly. Commits will follow one
 - Stage and commit this last modification 
 
 [![](https://mermaid.ink/img/pako:eNo1j81qw0AMhF9F6GRDUhpCQ2tCwCE5tKdCetyLvCvHS_cnrLW0IeTdu3bbm2b0jQbdUEfD2GDv4pceKAnsP1QAgNdgpXra9LRZbbu0m6QlBzp6b6WG5XIHbfW8eqFu3h_9Ra7wTmee1FseBSgAz64Nhr8fBvGunk-3c3pf6cd-zTN_-mTHEsM0t8awgTF6ho5Gq2EKwigpa8mJQSLIwL-uiTp7DlLjAj0nT9aUX25Ti8JCeVbYlNFwT9mJQhXuBc0XQ8JHYyUmbHpyIy-QssTTNWhsShX_QwdL50T-j7r_AMqAZsg)](https://mermaid.live/edit#pako:eNo1j81qw0AMhF9F6GRDUhpCQ2tCwCE5tKdCetyLvCvHS_cnrLW0IeTdu3bbm2b0jQbdUEfD2GDv4pceKAnsP1QAgNdgpXra9LRZbbu0m6QlBzp6b6WG5XIHbfW8eqFu3h_9Ra7wTmee1FseBSgAz64Nhr8fBvGunk-3c3pf6cd-zTN_-mTHEsM0t8awgTF6ho5Gq2EKwigpa8mJQSLIwL-uiTp7DlLjAj0nT9aUX25Ti8JCeVbYlNFwT9mJQhXuBc0XQ8JHYyUmbHpyIy-QssTTNWhsShX_QwdL50T-j7r_AMqAZsg)
-#### Linear History : Add some content and commit regularly 
+#### Linear History: Add some content and commit regularly 
 - Add some content about you (Personal Info like name, age, class, and a photo if you want - Formation - Professional Experience - Other things about you like your hobbies for example)
-- Stage 
-- Commit 
-- Repeat until you have something similar to:
+- **Stage** and **Commit** regularly (every commit should have a meaningful name)
+- Repeat until you have something similar to (it would ideally have more commits):
 
 [![](https://mermaid.ink/img/pako:eNo1kFtrAjEQhf_KkKcVtFRKpV1E8LKChYJgH_dlTGY1NBdJJlQR_3uz2fZt5jtnDjNzF9IrErXojP-RZwwMq6_WAcDOaa5eZx3OpvNjWPStRgPSW6t5BJPJApbV2_Qdj0Vv7IVvsMcT9d1HigzogArVTtH16czWjEr0skyvKvncvVDxH77JEHvX10ulSEH0luCIUUvoByFySJJTIGAPfKaBKi-TJcdD7qrkrqs9hehdXnbnOj9I6yJtqq0PFll7N-BNwU3VXC8UNDlJA28K31afOkoyBp1PMStiLCzlAK3yx-69sxV5F0utqHOpqMNkuBWte2RruihkapRmH0TdoYk0FpjYH25OijofRP-mjcZTQPvnevwCVDqElA)](https://mermaid.live/edit#pako:eNo1kFtrAjEQhf_KkKcVtFRKpV1E8LKChYJgH_dlTGY1NBdJJlQR_3uz2fZt5jtnDjNzF9IrErXojP-RZwwMq6_WAcDOaa5eZx3OpvNjWPStRgPSW6t5BJPJApbV2_Qdj0Vv7IVvsMcT9d1HigzogArVTtH16czWjEr0skyvKvncvVDxH77JEHvX10ulSEH0luCIUUvoByFySJJTIGAPfKaBKi-TJcdD7qrkrqs9hehdXnbnOj9I6yJtqq0PFll7N-BNwU3VXC8UNDlJA28K31afOkoyBp1PMStiLCzlAK3yx-69sxV5F0utqHOpqMNkuBWte2RruihkapRmH0TdoYk0FpjYH25OijofRP-mjcZTQPvnevwCVDqElA)
 
-### Unlinear History 
-#### Branch and fast foward
+### Nonlinear History 
+#### Branch and fast forward
 [![](https://mermaid.ink/img/pako:eNpdkm9r2zAQxr_KoVFwRzJWxsrmrYEkdpqOFcqyl94LWTrFYvoTpDNtKf3ulWWNwPTGuud393Cn8wsTXiKrmTL-UQw8EPz81TlIJ479MfDTAMJbqynOqtQBBWnvYPMbZunOaao-Xyt-ffW9D6sp1NyUsktYLlewrr5cfeV95q090TM88CNO0Y8xEnAHmFXtJD59GMiay9l7ncs3lfioPmEuOPxFg-TddF9LiRKitwg9j1rAVAmRwihoDAjkgQacVenFaNFRMd5k4231gCF6l9q9c8oXts2sqXY-WD7NWvQm623VPp0waHQCC2gz2FX3Ogo0hjs_xoIuLmCX6W01D749HM7oNqN9tcndnxE6-d8S-sCdGLBsYTqWR8Kwus-f93_g5ia1cMbJXcS4Sp4z2meUjTsnDI-xOMC-XTffitagyjEo72j5iPo4UN17IzEslDamfqek6hxbMIvpcbRMv87L5Nyx9NIWO1anq0TFR0Md69xrSh1PkhO2UpMPrFbcRFwwPpI_PDvB6rQu_JfUaJ7mtSXr9Q249tNO)](https://mermaid.live/edit#pako:eNpdkm9r2zAQxr_KoVFwRzJWxsrmrYEkdpqOFcqyl94LWTrFYvoTpDNtKf3ulWWNwPTGuud393Cn8wsTXiKrmTL-UQw8EPz81TlIJ479MfDTAMJbqynOqtQBBWnvYPMbZunOaao-Xyt-ffW9D6sp1NyUsktYLlewrr5cfeV95q090TM88CNO0Y8xEnAHmFXtJD59GMiay9l7ncs3lfioPmEuOPxFg-TddF9LiRKitwg9j1rAVAmRwihoDAjkgQacVenFaNFRMd5k4231gCF6l9q9c8oXts2sqXY-WD7NWvQm623VPp0waHQCC2gz2FX3Ogo0hjs_xoIuLmCX6W01D749HM7oNqN9tcndnxE6-d8S-sCdGLBsYTqWR8Kwus-f93_g5ia1cMbJXcS4Sp4z2meUjTsnDI-xOMC-XTffitagyjEo72j5iPo4UN17IzEslDamfqek6hxbMIvpcbRMv87L5Nyx9NIWO1anq0TFR0Md69xrSh1PkhO2UpMPrFbcRFwwPpI_PDvB6rQu_JfUaJ7mtSXr9Q249tNO)
 *Commit graph with the main branch, the star indicate the HEAD*
 - Create a branch named "CSS"
 - Checkout that branch (Double-click on "CSS" branch in the "Branches view" and confirm the Check Out dialog that comes up)
 [![](https://mermaid.ink/img/pako:eNpdkm9r2zAQxr_KoVFwRzJWxsrqrYEkdtqOFcqyl94LWTrFYvoTpDNtKf3uk2WVjOmNdc_v7uFO5xcmvERWM2X8oxh4IPjxs3OQThz7Q-DHAYS3VlOcVakDCtLeweYXzNKd01R9vlT88uJbH1ZTqLkpZeewXK5gXX25uOJ95q090jM88ANO0fcxEnAHmFXtJD59GMia89l7ncs3lfioPmEu2P9Bg-TddF9LiRKitwg9j1rAVAmRwihoDAjkgQacVenFaNFRMd5k4231gCF6l9q9c8oXts2sqXY-WD7NWvQm623VPh0xaHQCC2gz2FX3Ogo0hjs_xoLOzmCX6U01D77d70_oJqPbapO7PyF08r8l9IE7MWDZwnQsj4RhdZ8_73_D9XVq4YRFjKtk-K-eXTsnDI9x4nDbrpuvRWhQ5RiUd7R8RH0YqO69kRgWShtTv1NSdY4tmMX0LFqmn-Zlsu1YemOLHavTVaLio6GOde41pY5HyQlbqckHVituIi4YH8nvn51gdVoUviU1mqdJbcl6_QsaMNGf)](https://mermaid.live/edit#pako:eNpdkm9r2zAQxr_KoVFwRzJWxsrqrYEkdtqOFcqyl94LWTrFYvoTpDNtKf3uk2WVjOmNdc_v7uFO5xcmvERWM2X8oxh4IPjxs3OQThz7Q-DHAYS3VlOcVakDCtLeweYXzNKd01R9vlT88uJbH1ZTqLkpZeewXK5gXX25uOJ95q090jM88ANO0fcxEnAHmFXtJD59GMia89l7ncs3lfioPmEu2P9Bg-TddF9LiRKitwg9j1rAVAmRwihoDAjkgQacVenFaNFRMd5k4231gCF6l9q9c8oXts2sqXY-WD7NWvQm623VPh0xaHQCC2gz2FX3Ogo0hjs_xoLOzmCX6U01D77d70_oJqPbapO7PyF08r8l9IE7MWDZwnQsj4RhdZ8_73_D9XVq4YRFjKtk-K-eXTsnDI9x4nDbrpuvRWhQ5RiUd7R8RH0YqO69kRgWShtTv1NSdY4tmMX0LFqmn-Zlsu1YemOLHavTVaLio6GOde41pY5HyQlbqckHVituIi4YH8nvn51gdVoUviU1mqdJbcl6_QsaMNGf)
 *Commit graph with two branches main and css pointing the same commit*
-- Add a CSS file and commit
+- Add a CSS file and commit ( *feat: Add a CSS page for style* ) 
 - Add some CSS and commit
 [![](https://mermaid.ink/img/pako:eNpdkm9r2zAQxr_Kob1xR1JWxsrqtYEkdpqOFsqyl94LWTrFYvoTpDNtKf3ulWWNwvTGut9z91h30isTXiKrmTL-SQw8ENz_6hykFcf-GPhpAOGt1RRnKnVAQdo72PyGGd05TdW3S8UvL677sJpCzU0pO4PlcgXr6vvFFe-z3toTvcAjP-IU_RwjAXeAmWon8fl8IGvOZu91Lt9U4ov6irng8BcNknfTfi0lSojeIvQ8agFTJUQKo6AxIJAHGnCm0ovRoqNivMnG2-oRQ_QuHffOKV-0bdaaaueD5VOvhTeZt1X7fMKg0QksQpuFXfWgo0BjuPNjLNIuS7fV3PX2cCj8NvN9tcnn_uDo5H_j7wN3YsAy_2lZHgnD6iF_Pv-Bm5v08w9ZxLhKhjPfZ55dOycMj3HSYd-umx8FNKhyDMo7Wj6hPg5U995IDAuljak_Kak6xxbMYhqIlum5vE62HUvTtdixOm0lKj4a6ljn3lLqeJKcsJWafGC14ibigvGR_OHFCVanK8J_SY3mqVNbst7eAXSC0M0)](https://mermaid.live/edit#pako:eNpdkm9r2zAQxr_Kob1xR1JWxsrqtYEkdpqOFsqyl94LWTrFYvoTpDNtKf3ulWWNwvTGut9z91h30isTXiKrmTL-SQw8ENz_6hykFcf-GPhpAOGt1RRnKnVAQdo72PyGGd05TdW3S8UvL677sJpCzU0pO4PlcgXr6vvFFe-z3toTvcAjP-IU_RwjAXeAmWon8fl8IGvOZu91Lt9U4ov6irng8BcNknfTfi0lSojeIvQ8agFTJUQKo6AxIJAHGnCm0ovRoqNivMnG2-oRQ_QuHffOKV-0bdaaaueD5VOvhTeZt1X7fMKg0QksQpuFXfWgo0BjuPNjLNIuS7fV3PX2cCj8NvN9tcnn_uDo5H_j7wN3YsAy_2lZHgnD6iF_Pv-Bm5v08w9ZxLhKhjPfZ55dOycMj3HSYd-umx8FNKhyDMo7Wj6hPg5U995IDAuljak_Kak6xxbMYhqIlum5vE62HUvTtdixOm0lKj4a6ljn3lLqeJKcsJWafGC14ibigvGR_OHFCVanK8J_SY3mqVNbst7eAXSC0M0)
 *CSS branch is two commits in advance*
-- Checkout the main/master branch (Double-click on master branch in the "Branches view" and confirm the Check Out dialog that comes up)
-- Merge the modification from CSS into master 
-- Include your css into your html
+- Checkout the main/master branch (Double-click on the master branch in the "Branches view" and confirm the Check Out dialog that comes up)
+- Merge the modifications from CSS into master 
+- Include your CSS into your HTML
 - Commit new index.html
 [![](https://mermaid.ink/img/pako:eNpdkttq3DAQhl9lUG-cslsaSkPrJAu7a28ONBC6uXQuZGm0FtVhkcYkIeTdK8sqCdWNNN8_86MZ6ZUJL5HVTBn_JAYeCH797hykFcf-EPhxAOGt1RRnKnVAQdo72DzAjG6cpur7meJnpxd9WE2h5qaUncByuYJ19eP0J--z3tojvcA9P-AU3Y6RgDvATLWT-PxlIGtOZu91Lt9U4qv6hrlg_wcNknfTeS0lSojeIvQ8agFTJUQKo6AxIJAHGnCm0ovRoqNivMnG2-oeQ_QuXffGKV-0bdaaaueD5VOvhTeZt1X7fMSg0QksQpuFXXWno0BjuPNjLNIuS1fV3PV2vy_8KvPrapPv_c7Ryf_G3wfuxIBl_tOyPBKG1V3ePj_C5WVyepdFjKtk-JFn184Jw2Ms5XDdrpvzwhpUOQblHS2fUB8GqntvJIaF0sbUn5RUnWMLZjHNRMv0Y14n546lAVvsWJ2OEhUfDXWsc28pdTxKTthKTT6wWnETccH4SH7_4gSr0yvhv6RG89SsLVlvfwEOstIS)](https://mermaid.live/edit#pako:eNpdkttq3DAQhl9lUG-cslsaSkPrJAu7a28ONBC6uXQuZGm0FtVhkcYkIeTdK8sqCdWNNN8_86MZ6ZUJL5HVTBn_JAYeCH797hykFcf-EPhxAOGt1RRnKnVAQdo72DzAjG6cpur7meJnpxd9WE2h5qaUncByuYJ19eP0J--z3tojvcA9P-AU3Y6RgDvATLWT-PxlIGtOZu91Lt9U4qv6hrlg_wcNknfTeS0lSojeIvQ8agFTJUQKo6AxIJAHGnCm0ovRoqNivMnG2-oeQ_QuXffGKV-0bdaaaueD5VOvhTeZt1X7fMSg0QksQpuFXXWno0BjuPNjLNIuS1fV3PV2vy_8KvPrapPv_c7Ryf_G3wfuxIBl_tOyPBKG1V3ePj_C5WVyepdFjKtk-JFn184Jw2Ms5XDdrpvzwhpUOQblHS2fUB8GqntvJIaF0sbUn5RUnWMLZjHNRMv0Y14n546lAVvsWJ2OEhUfDXWsc28pdTxKTthKTT6wWnETccH4SH7_4gSr0yvhv6RG89SsLVlvfwEOstIS)
 *Css was ahead from master it should result in a fastfoward*
@@ -201,11 +205,25 @@ GitHub prevents you from using a simple login/password workflow. You need to cre
 5. Copy your token as you will need it during the next step. Careful, once you leave the page, the token won't be visible anymore. (But don't worry, you can perform these few steps again if necessary). 
 
 #### Cloning 
-1. Commit and push all your change.  
+1. Commit and push all your change.
     - If SmartGit asks for the login/password, use your access token (previous step) instead of your password.  
     - Click `save credentials` to make sure you do not have to worry about it anymore!  
+2. Visit the repository on github (https://github.com/<USERNAME>/<USERNAME>.github.io) 
 2. **Delete your local repository**
 3. Clone the project back from github
+
+#### Collaborative work 
+
+In groups of two : 
+1. Create a repository 
+  - Create **ONE** new repository on Github, you can initialize it with a Readme and a License (e.g. MIT) 
+  - In Settings > Access > Add the other member of the group as an admin of the repository 
+2. Clone the repository (Both members)
+3. Repeat the step of the single user projects
+  - One member creates an index.html, **stages**, **commits** and **pushes** his modification on the remote repository
+  - The other members pull the modification and add a paragraph **stages**, **commits** and **pushes** his modification on the remote repository
+  - Repeat several times (adding paragraph, CSS ...), before editing the files at same times. Commits and push as often as possible.
+
 
 ### Bonus
 - Modify a commit message: Come back to your commits and add more information to your commits message 
