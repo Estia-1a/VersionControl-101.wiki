@@ -24,7 +24,7 @@ If Smartgit is not installed start at step 1, otherwise launch smartgit and star
 1. **Download:** the [portable bundle](https://www.syntevo.com/downloads/smartgit/smartgit-portable-21_2_2.7z)
 2. **Unpack:**   unzip the downloaded 7z file into an arbitrary directory of your choice (depending on the available space on your computer, you may prefer `C:/programs/`)
  3. **Start**: Once unzipped : launch `smartgit.exe` in the `bin`  folder 
- 4. **License**: Select the non-commercial use only (third option). Wait 10 seconds, confirm and agree
+ 4. **License**: Select the **First Option**, click continue anyway. You have a 30-day license, for longer use you can apply for an [academic licence](https://www.syntevo.com/register-non-commercial/#academic) with your net.estia.fr or etu.estia.fr adresse. 
  5. **User Info:** 
     - *User Name* will be used to sign your commits: Type your name or alias. Remember that this is what teachers will see when you commit. (And the rest of the world  on public project). 
     - *Email address* Use the email address of your [github account]. Prefer your estia address or the private address provided by github as it will help keep track of your production when submitting the Projet Génie Info. 
