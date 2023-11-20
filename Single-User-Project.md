@@ -12,26 +12,22 @@ This email address will be used to sign your commits, if you use it on public re
 1. In the upper-right corner of any page, click your profile photo, then click **Settings**.
 2. In the "Access" section of the sidebar, click  **Emails**.
 3. To keep your email address private when performing web-based Git operations, click **Keep my email addresses private**.![Image of checkbox to keep your email address private](https://docs.github.com/assets/cb-31265/images/help/settings/email_privacy.png)
-4. Copy the email address (number-name@users.noreply.github.com) when you need to configure your git client. 
+4. **Copy the email address (number-name@users.noreply.github.com) when you need to configure your git client.**
 ### Git Client Installation
 
 If you are already using a specific git client, you can continue using this one. Otherwise, we invite you to use Smartgit. 
 
 #### Instructions
 
-If Smartgit is not installed start at step 1, otherwise launch smartgit and start at step 4. 
+ 1. **License**: download the license file from moodle: https://ingenieurs.estia.fr/pluginfile.php/20501/mod_folder/content/0/syntevo%20Non-Commercial%20License.lic?forcedownload=1
+ 2. **Start**: launch the application smartgit from your search bar
+ 3. **User Info:** 
+    - *User Name* will be used to sign your commits: Copy your github handle (the name of your github account) 
+    - *Email address* Use the email address of your [github account]. Use the private address provided by github (https://github.com/settings/emails)
+ 4. **ssh client:**  Use smartGit as SSH client
+ 5. **Style:** Commits **(Log History)**
+ 6. **Privacy:** Choose what you want to send. 
 
-1. **Download:** the [portable bundle](https://www.syntevo.com/downloads/smartgit/smartgit-portable-21_2_2.7z)
-2. **Unpack:**   unzip the downloaded 7z file into an arbitrary directory of your choice (depending on the available space on your computer, you may prefer `C:/programs/`)
- 3. **Start**: Once unzipped : launch `smartgit.exe` in the `bin`  folder 
- 4. **License**: Select the **First Option**, click continue anyway. You have a 30-day license, for longer use you can apply for an [academic licence](https://www.syntevo.com/register-non-commercial/#academic) with your net.estia.fr or etu.estia.fr adresse. 
- 5. **User Info:** 
-    - *User Name* will be used to sign your commits: Type your name or alias. Remember that this is what teachers will see when you commit. (And the rest of the world  on public project). 
-    - *Email address* Use the email address of your [github account]. Prefer your estia address or the private address provided by github as it will help keep track of your production when submitting the Projet Génie Info. 
- 6. **ssh client:**  Use smartGit as SSH client
- 7. **Style:** Commits (Log History)
- 8. **Privacy:** Choose what you want to send. 
- 9. **What do you want to do** : Go to the next item in this activity : First Project 
 [![Video explaining how to install smartgit](https://github.com/Estia-1a/VersionControl-101/blob/main/ressources/TutoSmartGit.gif)](https://github.com/Estia-1a/VersionControl-101/raw/main/ressources/tutoSmartGit.m4v)
 
 ## First Project - your GitHub page 
