@@ -48,60 +48,14 @@ Your first project will be to create your personal page on GitHub. We invite you
 2. In the SmartGit menu: Repository > Add or Create - Select the folder you created 
 
 #### Your first commit 
-Your first commit will be a README file. 
-A README is a text file that introduces and explains a project. It contains information that is commonly required to understand what the project is about. 
-It should explain how to install, use or contribute to your project. 
-
-It should be the first file you create on a project as it will give you the habit of documenting your projects. READMEs are usually written in a format called [markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) that allows you to easily write formatted text with a text editor. 
-
-Today, we will use it to mark what we have to do for this activity. 
-
-```markdown 
-# My page
-This will be my home page
-
-## ToDo list
- - [ ] 1. Local Repository 
-  - [ ] 1.1) Create your first commit with this Readme
-  - [ ] 1.2) Amend the previous commit to check the first and second box.
-- [ ] 2. Linear History 
-  - [ ] 2.1) First Commits: index.html
-  - [ ] 2.1.1) Create a bare index.html (just the basic structure with no content)
-  - [ ] 2.1.2) Add and commit some elements about you (Your name, a short bio)
-  - [ ] 2.1.3) Add and commit some more elements about you (Formation, Experience ... )
-- [ ] 3. Nonlinear History 
-  - [ ] 3.1) First Branch: Style
-    - [ ] 3.1.1) Create a branch name style and check it out
-    - [ ] 3.1.2) Create an empty style.css file and commit it
-    - [ ] 3.1.3) Add some style to your page and commit them
-  - [ ] 3.2) First fast-forward Merge
-    - [ ] 3.2.1) Go back to the main Branch
-    - [ ] 3.2.2) Merge Style into main ( fast-forward )
-    - [ ] 3.2.3) Include the CSS into your HTML
-    - [ ] 3.2.4) Commit the new index.html
-  - [ ] 3.3. First Merge-Commit
-    - [ ] 3.3.1) checkout the branch style
-    - [ ] 3.3.2) Add some more style and commit
-    - [ ] 3.3.3) checkout the branch main
-    - [ ] 3.3.4) Merge the change from style
- - [ ] 4. Remote Repository
-```
-Create the file Readme with .md extension.
-
-### Local Repository
-- Stage the Readme.md file
-- Commit it with a meaningful comment, e.g. ( *docs: Add a readme* ) see [conventional Commits](https://www.conventionalcommits.org/fr/v1.0.0/)
-- Modify your Readme file to check the first and second boxes (add an x between the [])
-- Stage the file 
-- Amend the last Commit (check the checkbox *amend last commit* to add these modifications to the last commit) 
-
-### Linear History 
-You will learn to make changes and commit them regularly. Commits will follow one another in a linear way.
 
 #### Create an empty webpage
 - Create an empty file called index.html
 - Stage the newly created file `index.html`
-- Commit the staged modification, give this commit a meaningful comment ( e.g. *feat: Add and index.html* ) 
+- Commit the staged modification, give this commit a meaningful comment ( e.g. *feat: Add and index.html* ) see [conventional Commits](https://www.conventionalcommits.org/fr/v1.0.0/)
+
+### Linear History 
+You will learn to make changes and commit them regularly. Commits will follow one another in a linear way.
 
 #### Create the webpage 
 - Add a basic HTML skeleton 
@@ -207,6 +161,23 @@ GitHub prevents you from using a simple login/password workflow. You need to cre
 2. Visit the repository on github (https://github.com/<USERNAME>/<USERNAME>.github.io) 
 2. **Delete your local repository**
 3. Clone the project back from github
+
+### Finishing up 
+
+#### README 
+All repository should contains a README file.  A README is a text file that introduces and explains a project. It contains information that is commonly required to understand what the project is about. 
+It should explain how to install, use or contribute to your project. 
+
+It should be the first file you create on a project as it will give you the habit of documenting your projects. READMEs are usually written in a format called [markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) that allows you to easily write formatted text with a text editor. 
+
+Today, we will use it to mark what we have to do for this activity. 
+
+```markdown 
+# My page
+This is my home page
+
+```
+Create the file Readme with .md extension.
 
 ## Collaborative work 
 
