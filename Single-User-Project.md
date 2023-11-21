@@ -90,7 +90,7 @@ Create the file Readme with .md extension.
 
 ### Local Repository
 - Stage the Readme.md file
-- Commit it with a meaningful comment, e.g. ( *docs: Add a readme* ) 
+- Commit it with a meaningful comment, e.g. ( *docs: Add a readme* ) see [conventional Commits](https://www.conventionalcommits.org/fr/v1.0.0/)
 - Modify your Readme file to check the first and second boxes (add an x between the [])
 - Stage the file 
 - Amend the last Commit (check the checkbox *amend last commit* to add these modifications to the last commit) 
