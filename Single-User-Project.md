@@ -45,7 +45,7 @@ Your first project will be to create your personal page on GitHub. We invite you
 
 ### Start from scratch 
 1. Create an empty folder named `githubPage` in your preferred directory (where you want your projects to be stored, maybe `document/1a/info/`)
-2. In the menu: Repository > Add or Create - Select the folder you created 
+2. In the SmartGit menu: Repository > Add or Create - Select the folder you created 
 
 #### Your first commit 
 Your first commit will be a README file. 
