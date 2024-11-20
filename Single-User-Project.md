@@ -1,4 +1,7 @@
 # Version Control System - Activity 1 
+
+## Go to the [new website](https://estia-1a.github.io/VersionControl-101/activities/setup/Github_Account_Creation.html)
+
 ## Setup
 
 ### GitHub account creation 
