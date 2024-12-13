@@ -150,13 +150,16 @@ This step will explain how to `push` your project to a remote repository on GitH
 2. In the menu Remote > Add 
 
 #### Git Token
-GitHub prevents you from using a simple login/password workflow. You need to create a specific `access token`
-1. On GitHub, go to settings (by clicking on your profile picture)
-2. Go to `developer settings` (left menu, very bottom)
-3. Click on `personal access token`
-4. Click on generate a token (with a meaningful name). **Warning**: Make sure to check all permission(s) you want to grant!
-5. Copy your token as you will need it during the next step. Careful, once you leave the page, the token won't be visible anymore. (But don't worry, you can perform these few steps again if necessary). 
-
+GitHub prevents you from using a simple login/password workflow. 
+1. In smartgit, in the menu **Edit > Preferences **
+2. In the Preference window open the tab (on the left): **Hosting Provider**
+3. Click the **button Add** (right side) > Github
+4. Click the **button Generate API Token** 
+5. *We recommend not setting a master password* if you do use a password you will remember
+5. It should open a web page (if the page doesn't show up, explore your browser)
+6. If you are not automatically connected to github : **Log in** with your account 
+7. **Authorize** Synthevo / Smartgit to access github
+8. Go back to smartgit the token input should be full of ●●●●, Click the **add button**
 #### Cloning 
 1. Commit and push all your change.
     - If SmartGit asks for the login/password, use your access token (previous step) instead of your password.  
